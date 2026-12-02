@@ -59,6 +59,7 @@ MANUAL_FILE = os.path.join(HERE, "wallets_manual.txt")   # optional: paste walle
 STATE_FILE = os.path.join(HERE, "state.json")
 COPIES_FILE = os.path.join(HERE, "copies.csv")
 SCORECARD_FILE = os.path.join(HERE, "scorecard.md")
+ACTIVITY_FILE = os.path.join(HERE, "activity.json")   # feed shown on the dashboard
 
 DATA = "https://data-api.polymarket.com"
 CLOB = "https://clob.polymarket.com"
@@ -67,8 +68,14 @@ GAMMA = "https://gamma-api.polymarket.com"
 FIELDS = [
     "copied_at", "wallet", "wallet_name", "market", "outcome", "condition_id",
     "outcome_index", "token_id", "their_price", "our_price", "their_bet",
-    "stake", "status", "exit_price", "profit", "closed_at",
+    "stake", "status", "exit_price", "profit", "closed_at", "event_slug",
 ]
+
+ACTIVITY = []   # what happened this run, newest last
+
+
+def log(kind, who, wallet, bet, note):
+    ACTIVITY.append({"at": stamp(), "k": kind, "who": who, "w": wallet, "m": bet or "", "n": note})
 
 
 # ---------------- Helpers ----------------
@@ -359,7 +366,9 @@ def bankroll_now(copies):
 
 
 def check_wallets(wallets, copies, state):
+    """Returns how many new trades the followed wallets made since the last run."""
     first_run = not state
+    seen = 0
     open_by_key = {(c["wallet"], c["token_id"]): c for c in copies if c["status"] == "open"}
     for wal in wallets:
         w, name = wal["wallet"], wal["name"]
@@ -375,8 +384,10 @@ def check_wallets(wallets, copies, state):
             state[w] = int(new[-1]["timestamp"])
         if first_run or not last:
             continue  # first time seeing this wallet: just mark where we are, don't copy old trades
+        seen += len(new)
         for t in new:
             token = str(t.get("token_id") or t.get("asset"))
+            bet = f"{t.get('outcome')} — {t.get('title')}"
             side = str(t.get("side", "")).upper()
             their_price = float(t.get("price") or 0)
             their_bet = float(t.get("size") or 0) * their_price
@@ -384,7 +395,9 @@ def check_wallets(wallets, copies, state):
             if side == "SELL" and key in open_by_key:
                 bid = price_now(token, "SELL")
                 if bid is not None:
-                    close_copy(open_by_key.pop(key), bid, "sold (they sold)")
+                    cc = open_by_key.pop(key)
+                    close_copy(cc, bid, "sold (they sold)")
+                    log("sold", name, w, bet, f"They sold, so we sold at {bid:.2f} ({float(cc['profit']):+.2f})")
                     print(f"CLOSED copy of {name}: {t.get('title')}")
                 continue
             if side != "BUY" or their_bet < MIN_THEIR_BET or key in open_by_key:
@@ -395,6 +408,7 @@ def check_wallets(wallets, copies, state):
             vol = float(info.get("volumeNum") or info.get("volume") or 0)
             if info and vol < MIN_MARKET_VOLUME:
                 print(f"  skipped (small market ${vol:,.0f}): {t.get('title')}")
+                log("skip", name, w, bet, f"Market too small (${vol:,.0f} traded)")
                 continue
             start = info.get("gameStartTime") or info.get("startTime")
             if PREGAME_ONLY and start:
@@ -404,6 +418,7 @@ def check_wallets(wallets, copies, state):
                         st = st.replace(tzinfo=timezone.utc)
                     if datetime.fromtimestamp(int(t["timestamp"]), timezone.utc) >= st or now_utc() >= st:
                         print(f"  skipped (game already started): {t.get('title')}")
+                        log("skip", name, w, bet, "Game had already started")
                         continue
                 except Exception:
                     pass
@@ -412,10 +427,13 @@ def check_wallets(wallets, copies, state):
             stake = round(bank * BET_PCT * (1 if wal.get("tier", "A") == "A" else 0.5), 2)
             if stake <= 0 or in_play + stake > bank * MAX_OPEN_PCT:
                 print(f"  skipped (too much already in open bets): {t.get('title')}")
+                log("skip", name, w, bet, "Too much already in open bets")
                 continue
             ours = price_now(token, "BUY")
             if ours is None or ours > MAX_PRICE or ours - their_price > MAX_CHASE:
                 print(f"  skipped (price ran to {ours}): {t.get('title')}")
+                log("skip", name, w, bet, "Nobody selling right now" if ours is None else
+                    f"Price moved: they paid {their_price:.2f}, now {ours:.2f}")
                 continue
             c = {
                 "copied_at": stamp(), "wallet": w, "wallet_name": name,
@@ -424,11 +442,15 @@ def check_wallets(wallets, copies, state):
                 "token_id": token, "their_price": round(their_price, 3),
                 "our_price": round(ours, 3), "their_bet": round(their_bet),
                 "stake": stake, "status": "open", "exit_price": "", "profit": "", "closed_at": "",
+                "event_slug": t.get("event_slug") or t.get("slug") or "",
             }
             copies.append(c)
             open_by_key[key] = c
             print(f"NEW COPY: {name} bought {t.get('outcome')} @ {their_price:.2f}, "
                   f"we get {ours:.2f} - {t.get('title')}")
+            log("copy", name, w, bet, f"They bet ${their_bet:,.0f} at {their_price:.2f}. "
+                f"We bet ${stake:,.2f} at {ours:.2f}")
+    return seen
 
 
 def settle(copies):
@@ -446,6 +468,8 @@ def settle(copies):
         if len(prices) <= idx or max(prices) < 0.99:
             continue
         close_copy(c, prices[idx], "settled")
+        log("won" if float(c["profit"]) > 0 else "lost", c["wallet_name"], c["wallet"],
+            f"{c['outcome']} — {c['market']}", f"Game over: {float(c['profit']):+.2f}")
         print(f"SETTLED: {c['profit']} - {c['market']}")
 
 
@@ -501,7 +525,7 @@ def write_scorecard(copies, wallets):
 
 # ---------------- Live dashboard (index.html) ----------------
 
-def write_dashboard(copies, wallets):
+def write_dashboard(copies, wallets, activity, seen):
     done = sorted((c for c in copies if c["status"] != "open"), key=lambda c: c["closed_at"])
     open_ = [c for c in copies if c["status"] == "open"]
     bank = START_BANKROLL
@@ -514,74 +538,176 @@ def write_dashboard(copies, wallets):
     profit = bank - START_BANKROLL
     today = now_utc().strftime("%Y-%m-%d")
     today_p = sum(float(c["profit"]) for c in done if c["closed_at"].startswith(today))
-    recent = [{"w": float(c["profit"]) > 0, "m": f"{c['outcome']} — {c['market']}", "p": float(c["profit"]),
-               "who": c["wallet_name"], "at": c["closed_at"]} for c in done[-15:][::-1]]
-    opens = [{"m": f"{c['outcome']} — {c['market']}", "s": float(c["stake"]), "pr": c["our_price"],
-              "who": c["wallet_name"]} for c in open_]
+
+    bets = []
+    for c in sorted(copies, key=lambda c: c["copied_at"], reverse=True)[:300]:
+        st = c["status"]
+        if st != "open":
+            st = "sold" if st.startswith("sold") else ("won" if float(c["profit"]) > 0 else "lost")
+        bets.append({"at": c["copied_at"], "who": c["wallet_name"], "w": c["wallet"],
+                     "m": f"{c['outcome']} — {c['market']}", "slug": c.get("event_slug") or "",
+                     "their": c["their_price"], "ours": c["our_price"], "tb": c["their_bet"],
+                     "stake": float(c["stake"]), "st": st,
+                     "p": float(c["profit"]) if c["profit"] != "" else None})
+
+    per = defaultdict(lambda: [0, 0.0])
+    for c in copies:
+        per[c["wallet"]][0] += 1
+        if c["status"] != "open":
+            per[c["wallet"]][1] += float(c["profit"])
+    people = [{"name": w["name"], "w": w["wallet"], "tier": w.get("tier", "A"), "skill": w.get("skill", 0),
+               "profit": w.get("profit", 0), "bets": w.get("closed_bets", 0), "win": w.get("win_rate", 0),
+               "roi": w.get("roi", 0), "good": w.get("good_months", 0), "months": w.get("months", 0),
+               "n": per[w["wallet"]][0], "p": round(per[w["wallet"]][1], 2)} for w in wallets]
+
     data = {
         "bank": round(bank, 2), "start": START_BANKROLL, "profit": round(profit, 2),
         "pct": round(profit / START_BANKROLL * 100, 1), "today": round(today_p, 2),
         "wins": wins, "losses": len(done) - wins,
         "edge": round(profit / staked * 100, 1) if staked else 0,
-        "in_play": round(sum(float(c["stake"]) for c in open_), 2),
-        "following": len(wallets), "updated": stamp() + " UTC",
-        "points": points, "recent": recent, "opens": opens,
+        "in_play": round(sum(float(c["stake"]) for c in open_), 2), "n_open": len(open_),
+        "following": len(wallets), "updated": stamp(), "seen": seen,
+        "list_updated": (load(WALLETS_FILE, {}) or {}).get("updated", ""),
+        "points": points, "activity": activity[:150], "bets": bets, "people": people,
+        "rules": {"min_bet": MIN_THEIR_BET, "chase": MAX_CHASE, "pct": BET_PCT},
     }
-    html = DASH_TEMPLATE.replace("__DATA__", json.dumps(data))
-    with open(os.path.join(HERE, DASHBOARD_FILE), "w") as f:
+    html = DASH_TEMPLATE.replace("__DATA__", json.dumps(data).replace("</", "<\\/"))
+    with open(os.path.join(HERE, DASHBOARD_FILE), "w", encoding="utf-8") as f:
         f.write(html)
 
 
-DASH_TEMPLATE = """<!DOCTYPE html>
+DASH_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="refresh" content="300">
 <title>Copy Bot</title>
 <style>
-.viz-root{color-scheme:light;--surface-1:#fff;--page:#f9f9f9;--text-primary:#191919;--text-secondary:#666;
- --series-1:#257de0;--grid:#e7e7e7;--axis:#c2c2c2;--up:#006c10;--down:#b3261e;--ring:rgba(11,11,11,.10)}
-@media (prefers-color-scheme:dark){:root .viz-root{color-scheme:dark;--surface-1:#191919;--page:#0b0b0b;
- --text-primary:#efefef;--text-secondary:#9c9c9c;--series-1:#338ced;--grid:#303030;--axis:#474747;
- --up:#53c556;--down:#ff8a80;--ring:rgba(255,255,255,.10)}}
-*{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.viz-root{background:var(--page);color:var(--text-primary);min-height:100vh;padding:16px;max-width:760px;margin:0 auto}
-h1{font-size:15px;font-weight:600;color:var(--text-secondary);margin:4px 0 2px}
-.hero{font-size:44px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.delta{font-size:15px;font-weight:600}.up{color:var(--up)}.down{color:var(--down)}
+.viz-root{color-scheme:light;--surface-1:#fff;--surface-2:#f2f2f0;--page:#f7f7f5;--text-primary:#191919;--text-secondary:#666;
+ --series-1:#257de0;--grid:#e7e7e7;--axis:#c2c2c2;--up:#006c10;--down:#b3261e;--copy:#1f5fbf;--ring:rgba(11,11,11,.10)}
+@media (prefers-color-scheme:dark){:root .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#222;--page:#0b0b0b;
+ --text-primary:#efefef;--text-secondary:#9c9c9c;--series-1:#338ced;--grid:#2c2c2c;--axis:#474747;
+ --up:#53c556;--down:#ff8a80;--copy:#7cb2ff;--ring:rgba(255,255,255,.10)}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.viz-root{background:var(--page);color:var(--text-primary);min-height:100vh}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 20px 48px}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--axis)}a:hover{border-color:currentColor}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin-bottom:18px}
+.top h1{font-size:17px;margin:0;font-weight:650}.top h1 span{color:var(--text-secondary);font-weight:500}
 .sub{color:var(--text-secondary);font-size:13px}
-.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:12px;padding:14px;margin-top:14px}
-.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
-@media(min-width:600px){.tiles{grid-template-columns:repeat(4,1fr)}}
-.tile{background:var(--surface-1);border:1px solid var(--ring);border-radius:12px;padding:12px}
-.tile .k{font-size:12px;color:var(--text-secondary)}.tile .v{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
-#chart{position:relative}svg{display:block;width:100%;height:240px}
+.live{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--up);margin-right:6px;vertical-align:1px}
+.live.stale{background:var(--down)}
+.head{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:900px){.head{grid-template-columns:340px 1fr}}
+.panel{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:16px}
+.k{font-size:12px;color:var(--text-secondary)}
+.hero{font-size:42px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1;margin:2px 0 4px}
+.delta{font-size:14px;font-weight:600}.up{color:var(--up)}.down{color:var(--down)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin-top:16px;padding-top:14px;border-top:1px solid var(--grid)}
+.tiles .v{font-size:19px;font-weight:650;font-variant-numeric:tabular-nums}
+#chart{position:relative}svg{display:block;width:100%;height:250px}
 .tip{position:absolute;pointer-events:none;background:var(--surface-1);border:1px solid var(--ring);border-radius:8px;
  padding:6px 9px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,.15);display:none;white-space:nowrap}
-.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--grid);font-size:14px}
-.row:first-of-type{border-top:0}.row .m{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.row .p{font-variant-numeric:tabular-nums;font-weight:600;flex:none}
-h2{font-size:14px;margin:0 0 6px}
+.tabs{display:flex;gap:4px;margin:26px 0 0;border-bottom:1px solid var(--ring);overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.tabs button{all:unset;cursor:pointer;padding:10px 14px;font-weight:600;font-size:14px;color:var(--text-secondary);
+ border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--text-primary);border-color:var(--text-primary)}
+.tabs button:focus-visible{outline:2px solid var(--series-1);outline-offset:-2px}
+.tabs .n{font-weight:500;color:var(--text-secondary);margin-left:4px}
+.pane{display:none;padding-top:14px}.pane.on{display:block}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.chip{all:unset;cursor:pointer;font-size:13px;padding:5px 11px;border:1px solid var(--ring);border-radius:999px;background:var(--surface-1)}
+.chip[aria-pressed=true]{background:var(--text-primary);color:var(--page);border-color:var(--text-primary)}
+.chip:focus-visible{outline:2px solid var(--series-1);outline-offset:2px}
+input[type=search]{font:inherit;font-size:14px;padding:7px 11px;border:1px solid var(--ring);border-radius:8px;
+ background:var(--surface-1);color:inherit;min-width:220px}
+.feed{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px}
+.ev{display:grid;grid-template-columns:110px 78px 1fr;gap:4px 14px;padding:11px 16px;border-top:1px solid var(--grid);align-items:baseline}
+.ev:first-child{border-top:0}
+.ev .when{font-size:13px;color:var(--text-secondary);font-variant-numeric:tabular-nums}
+.tag{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.tag.copy{color:var(--copy)}.tag.skip{color:var(--text-secondary)}.tag.won{color:var(--up)}.tag.lost{color:var(--down)}.tag.sold{color:var(--text-primary)}
+.ev .what{min-width:0}.ev .what b{font-weight:600}.ev .note{font-size:13px;color:var(--text-secondary)}
+@media(max-width:620px){.ev{grid-template-columns:1fr auto}.ev .when{grid-column:1}.ev .tag{grid-column:2;grid-row:1;text-align:right}.ev .what{grid-column:1/-1}}
+.tbl{overflow-x:auto;background:var(--surface-1);border:1px solid var(--ring);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-top:1px solid var(--grid);white-space:nowrap}
+th{border-top:0;font-size:12px;font-weight:600;color:var(--text-secondary);background:var(--surface-2);position:sticky;top:0}
+th.s{cursor:pointer;user-select:none}th.s:hover{color:var(--text-primary)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td.bet{white-space:normal;min-width:260px;max-width:420px}
+.empty{padding:26px 16px;color:var(--text-secondary);font-size:14px}
+.foot{margin-top:28px}
 </style></head>
-<body><div class="viz-root">
-<h1>Paper bankroll</h1>
-<div class="hero" id="bank"></div>
-<div><span class="delta" id="delta"></span> <span class="sub" id="since"></span></div>
-<div class="tiles">
- <div class="tile"><div class="k">Today</div><div class="v" id="today"></div></div>
- <div class="tile"><div class="k">Record</div><div class="v" id="rec"></div></div>
- <div class="tile"><div class="k">Profit per $ bet</div><div class="v" id="edge"></div></div>
- <div class="tile"><div class="k">In open bets</div><div class="v" id="inplay"></div></div>
+<body><div class="viz-root"><div class="wrap">
+<div class="top">
+ <h1>Copy Bot <span>· paper trading, no real money</span></h1>
+ <div class="sub" id="status"></div>
 </div>
-<div class="card"><h2>Bankroll over time</h2><div id="chart"><svg id="svg"></svg><div class="tip" id="tip"></div></div></div>
-<div class="card"><h2>Latest results</h2><div id="recent"></div></div>
-<div class="card"><h2>Open bets</h2><div id="opens"></div></div>
-<p class="sub" id="upd"></p>
+<div class="head">
+ <div class="panel">
+  <div class="k">Paper bankroll</div>
+  <div class="hero" id="bank"></div>
+  <div><span class="delta" id="delta"></span> <span class="sub" id="since"></span></div>
+  <div class="tiles">
+   <div><div class="k">Today</div><div class="v" id="today"></div></div>
+   <div><div class="k">Record</div><div class="v" id="rec"></div></div>
+   <div><div class="k">Profit per $ bet</div><div class="v" id="edge"></div></div>
+   <div><div class="k">In open bets</div><div class="v" id="inplay"></div></div>
+  </div>
+ </div>
+ <div class="panel"><div class="k">Bankroll over time</div><div id="chart"><svg id="svg"></svg><div class="tip" id="tip"></div></div></div>
 </div>
+
+<div class="tabs" role="tablist">
+ <button role="tab" data-t="activity">Live activity<span class="n" id="n-activity"></span></button>
+ <button role="tab" data-t="bets">Our bets<span class="n" id="n-bets"></span></button>
+ <button role="tab" data-t="people">Bettors we follow<span class="n" id="n-people"></span></button>
+</div>
+
+<section class="pane" id="p-activity" role="tabpanel">
+ <div class="bar" id="actf">
+  <button class="chip" data-f="all" aria-pressed="true">Everything</button>
+  <button class="chip" data-f="copy" aria-pressed="false">Copied</button>
+  <button class="chip" data-f="skip" aria-pressed="false">Skipped</button>
+  <button class="chip" data-f="res" aria-pressed="false">Results</button>
+ </div>
+ <div class="feed" id="feed"></div>
+</section>
+
+<section class="pane" id="p-bets" role="tabpanel">
+ <div class="bar" id="betf">
+  <button class="chip" data-f="all" aria-pressed="true">All</button>
+  <button class="chip" data-f="open" aria-pressed="false">Open</button>
+  <button class="chip" data-f="done" aria-pressed="false">Finished</button>
+ </div>
+ <div class="tbl"><table><thead><tr><th>Copied</th><th>Bettor</th><th>Bet</th><th class="num">They bet</th>
+ <th class="num">They paid</th><th class="num">We paid</th><th class="num">Our stake</th><th>Status</th><th class="num">Profit</th></tr></thead>
+ <tbody id="bets"></tbody></table><div class="empty" id="bets-empty" hidden></div></div>
+</section>
+
+<section class="pane" id="p-people" role="tabpanel">
+ <div class="bar"><input type="search" id="q" placeholder="Search bettors" aria-label="Search bettors">
+  <span class="sub" id="ppl-note"></span></div>
+ <div class="tbl"><table><thead><tr id="ph"></tr></thead><tbody id="people"></tbody></table>
+ <div class="empty" id="people-empty" hidden></div></div>
+</section>
+
+<p class="sub foot" id="foot"></p>
+</div></div>
 <script>
 const D=__DATA__;
 const $=id=>document.getElementById(id);
 const money=v=>(v<0?'-':'')+'$'+Math.abs(v).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
 const sign=v=>(v>0?'+':'')+money(v);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const toDate=s=>new Date(String(s).replace(' ','T')+(String(s).length<=16?':00Z':''));
+const when=s=>{const d=toDate(s);return isNaN(d)?esc(s):d.toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})};
+const prof=(name,w)=>'<a href="https://polymarket.com/profile/'+esc(w)+'" target="_blank" rel="noopener">'+esc(name)+'</a>';
+const cents=p=>p===''||p==null?'–':Math.round(parseFloat(p)*100)+'¢';
+
+// header
+const ago=Math.round((Date.now()-toDate(D.updated))/60000);
+$('status').innerHTML='<span class="live'+(ago>30?' stale':'')+'"></span>Last check '+when(D.updated)+
+ ' ('+(ago<1?'just now':ago+' min ago')+') · watching '+D.following+' bettors · '+D.seen+' new trades seen';
 $('bank').textContent=money(D.bank);
 const dl=$('delta');dl.textContent=(D.profit>=0?'▲ ':'▼ ')+sign(D.profit)+' ('+(D.pct>0?'+':'')+D.pct+'%)';
 dl.className='delta '+(D.profit>=0?'up':'down');
@@ -589,16 +715,68 @@ $('since').textContent='since start ('+money(D.start)+')';
 const td=$('today');td.textContent=sign(D.today);td.className='v '+(D.today>0?'up':D.today<0?'down':'');
 $('rec').textContent=D.wins+'–'+D.losses;
 $('edge').textContent=(D.edge>0?'+':'')+D.edge+'%';
-$('inplay').textContent=money(D.in_play);
-$('upd').textContent='Following '+D.following+' sharp bettors · updated '+D.updated+' · refreshes every 5 min';
-function rows(el,items,fn,empty){el.innerHTML=items.length?items.map(fn).join(''):'<div class="sub">'+empty+'</div>'}
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-rows($('recent'),D.recent,r=>'<div class="row"><span class="m">'+(r.w?'✅ ':'❌ ')+esc(r.m)+'</span><span class="p '+(r.p>=0?'up':'down')+'">'+sign(r.p)+'</span></div>','No finished bets yet.');
-rows($('opens'),D.opens,o=>'<div class="row"><span class="m">'+esc(o.m)+'</span><span class="p">'+money(o.s)+' @ '+o.pr+'</span></div>','No open bets right now.');
+$('inplay').textContent=money(D.in_play)+' · '+D.n_open;
+$('n-activity').textContent=D.activity.length;$('n-bets').textContent=D.bets.length;$('n-people').textContent=D.following;
+$('foot').textContent='Page reloads every 5 minutes. The bot checks every 10 minutes. '+
+ 'It copies buys of $'+D.rules.min_bet+'+ by followed bettors, skips if the price moved more than '+
+ Math.round(D.rules.chase*100)+'¢, and bets '+Math.round(D.rules.pct*100)+'% of the bankroll (half for tier B).'+
+ (D.list_updated?' Bettor list rebuilt '+when(D.list_updated.slice(0,16).replace('T',' '))+'.':'');
+
+// tabs (remembered in the URL so the auto-reload keeps your place)
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function show(t){tabs.forEach(b=>{const on=b.dataset.t===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;$('p-'+b.dataset.t).classList.toggle('on',on)});
+ history.replaceState(null,'','#'+t)}
+tabs.forEach((b,i)=>{b.onclick=()=>show(b.dataset.t);b.onkeydown=e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+ if(d){const n=tabs[(i+d+tabs.length)%tabs.length];show(n.dataset.t);n.focus()}}});
+show(['activity','bets','people'].includes(location.hash.slice(1))?location.hash.slice(1):'activity');
+function chips(bar,fn){const cs=[...$(bar).querySelectorAll('.chip')];cs.forEach(c=>c.onclick=()=>{
+ cs.forEach(x=>x.setAttribute('aria-pressed',x===c));fn(c.dataset.f)})}
+
+// activity feed
+const LABEL={copy:'Copied',skip:'Skipped',sold:'Sold',won:'Won',lost:'Lost'};
+function feed(f){const rows=D.activity.filter(a=>f==='all'||a.k===f||(f==='res'&&['won','lost','sold'].includes(a.k)));
+ $('feed').innerHTML=rows.length?rows.map(a=>'<div class="ev"><span class="when">'+when(a.at)+'</span><span class="tag '+a.k+'">'+
+  (LABEL[a.k]||esc(a.k))+'</span><div class="what"><b>'+prof(a.who,a.w)+'</b> · '+esc(a.m)+'<div class="note">'+esc(a.n)+'</div></div></div>').join('')
+ :'<div class="empty">'+(D.activity.length?'Nothing of this kind yet.':
+  'Nothing yet. The bot only copies bets placed after it started watching, so the first ones show up here once a followed bettor makes a new sports bet.')+'</div>'}
+chips('actf',feed);feed('all');
+
+// our bets
+const ST={open:'Open',won:'Won',lost:'Lost',sold:'Sold early'};
+function bets(f){const rows=D.bets.filter(b=>f==='all'||(f==='open'?b.st==='open':b.st!=='open'));
+ $('bets').innerHTML=rows.map(b=>'<tr><td>'+when(b.at)+'</td><td>'+prof(b.who,b.w)+'</td><td class="bet">'+
+  (b.slug?'<a href="https://polymarket.com/event/'+esc(b.slug)+'" target="_blank" rel="noopener">'+esc(b.m)+'</a>':esc(b.m))+
+  '</td><td class="num">$'+Number(b.tb).toLocaleString()+'</td><td class="num">'+cents(b.their)+'</td><td class="num">'+cents(b.ours)+
+  '</td><td class="num">'+money(b.stake)+'</td><td class="'+(b.st==='won'?'up':b.st==='lost'?'down':'')+'">'+ST[b.st]+
+  '</td><td class="num '+(b.p>0?'up':b.p<0?'down':'')+'">'+(b.p==null?'–':sign(b.p))+'</td></tr>').join('');
+ const e=$('bets-empty');e.hidden=!!rows.length;e.textContent=D.bets.length?'None in this view.':'No paper bets yet.'}
+chips('betf',bets);bets('all');
+
+// bettors
+const COLS=[['#','i',1],['Tier','tier'],['Bettor','name'],['Skill score','skill',1],['Their profit','profit',1],['Finished bets','bets',1],
+ ['Win rate','win',1],['Cents per $','roi',1],['Good months','good',1],['Copied for us','n',1],['Our profit','p',1]];
+D.people.forEach((p,i)=>p.i=i+1);
+let sortK='i',sortDir=1;
+$('ph').innerHTML=COLS.map(([t,k,n])=>'<th class="s'+(n?' num':'')+'" data-k="'+k+'" tabindex="0" aria-sort="none">'+t+'</th>').join('');
+function people(){const q=$('q').value.trim().toLowerCase();
+ const rows=D.people.filter(p=>!q||p.name.toLowerCase().includes(q)||p.w.includes(q))
+  .sort((a,b)=>{const x=a[sortK],y=b[sortK];return (typeof x==='string'?x.localeCompare(y):x-y)*sortDir});
+ $('people').innerHTML=rows.map(p=>'<tr><td class="num">'+p.i+'</td><td>'+esc(p.tier)+'</td><td>'+prof(p.name,p.w)+'</td><td class="num">'+p.skill+
+  '</td><td class="num">$'+Math.round(p.profit).toLocaleString()+'</td><td class="num">'+p.bets.toLocaleString()+'</td><td class="num">'+
+  Math.round(p.win*100)+'%</td><td class="num">'+(p.roi*100).toFixed(1)+'¢</td><td class="num">'+Math.round(p.good*100)+'% of '+p.months+
+  '</td><td class="num">'+p.n+'</td><td class="num '+(p.p>0?'up':p.p<0?'down':'')+'">'+(p.n?sign(p.p):'–')+'</td></tr>').join('');
+ const e=$('people-empty');e.hidden=!!rows.length;
+ e.textContent=D.people.length?'No bettor matches that search.':'No bettors have passed the bar yet. The list is rebuilt once a day.'}
+document.querySelectorAll('#ph th').forEach(th=>{const go=()=>{const k=th.dataset.k;sortDir=sortK===k?-sortDir:(k==='name'||k==='tier'||k==='i'?1:-1);sortK=k;
+ document.querySelectorAll('#ph th').forEach(x=>x.setAttribute('aria-sort',x===th?(sortDir>0?'ascending':'descending'):'none'));people()};
+ th.onclick=go;th.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
+$('q').oninput=people;people();
+$('ppl-note').textContent='Tier A (top 20) get full-size copies, tier B half-size. Click a column to sort, a name to see them on Polymarket.';
+
 // chart
 const svg=$('svg'),tip=$('tip'),P=D.points;
 function draw(){
- const W=svg.clientWidth||600,H=240,L=56,R=12,T=12,B=26;svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ const W=svg.clientWidth||600,H=250,L=56,R=12,T=12,B=26;svg.setAttribute('viewBox','0 0 '+W+' '+H);
  const vs=P.map(p=>p.v);let lo=Math.min(...vs,D.start),hi=Math.max(...vs,D.start);if(hi-lo<1){hi+=10;lo-=10}
  const pad=(hi-lo)*.1;lo-=pad;hi+=pad;
  const x=i=>L+(P.length<2?0:(W-L-R)*i/(P.length-1)),y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
@@ -619,12 +797,13 @@ function draw(){
   const p=P[i],px=x(i),py=y(p.v);
   svg.querySelector('#xh').setAttribute('x1',px);svg.querySelector('#xh').setAttribute('x2',px);svg.querySelector('#xh').setAttribute('visibility','visible');
   const dt=svg.querySelector('#dot');dt.setAttribute('cx',px);dt.setAttribute('cy',py);dt.setAttribute('visibility','visible');
-  tip.innerHTML='<b>'+money(p.v)+'</b><br><span class="sub">'+esc(p.t)+'</span>'+(p.m?'<br>'+(p.p>=0?'+':'')+money(p.p)+' · '+esc(p.m).slice(0,40):'');
+  tip.innerHTML='<b>'+money(p.v)+'</b><br><span class="sub">'+when(p.t)+'</span>'+(p.m?'<br>'+sign(p.p)+' · '+esc(p.m).slice(0,40):'');
   tip.style.display='block';tip.style.left=Math.min(px+10,r.width-tip.offsetWidth-4)+'px';tip.style.top=Math.max(0,py-50)+'px'};
  svg.onmousemove=move;svg.ontouchstart=move;svg.ontouchmove=move;
  svg.onmouseleave=()=>{tip.style.display='none';svg.querySelector('#xh').setAttribute('visibility','hidden');svg.querySelector('#dot').setAttribute('visibility','hidden')};
 }
 draw();addEventListener('resize',draw);
+setTimeout(()=>location.reload(),300000);
 </script></body></html>"""
 
 
@@ -632,14 +811,15 @@ def main():
     wallets = get_wallets()
     copies = load_copies()
     state = load(STATE_FILE, {})
-    check_wallets(wallets, copies, state)
+    seen = check_wallets(wallets, copies, state)
     settle(copies)
     save(STATE_FILE, state)
     save_copies(copies)
+    activity = (ACTIVITY[::-1] + load(ACTIVITY_FILE, []))[:200]
+    save(ACTIVITY_FILE, activity)
     write_scorecard(copies, wallets)
-    write_dashboard(copies, wallets)
-    print(f"Done. {len(copies)} copies logged.")
-
+    write_dashboard(copies, wallets, activity, seen)
+    print(f"Done. {len(copies)} copies logged, {len(ACTIVITY)} new activity items.")
 
 if __name__ == "__main__":
     main()

@@ -51,6 +51,9 @@ MIN_MARKET_VOLUME = 25000 # only copy in big-enough markets (so our bet won't mo
 SPORTS_TAGS = ("nfl", "nba", "cfb", "ncaa", "cbb", "mlb", "nhl", "epl", "ufc", "mls",
                "soccer", "football", "basketball", "baseball", "hockey", "tennis", "golf",
                "laliga", "serie-a", "bundesliga", "ligue-1", "ucl", "uefa", "wnba", "boxing", "f1")
+USE_POLYMARKET_LEAGUES = True   # also count every league on Polymarket's official sports list
+SKIP_LEAGUES = ("cs2", "lol", "lol-wild-rift", "dota2", "val", "ow", "owq", "r6siege", "pubg",
+                "codmw", "mlbb", "lec", "lpl", "chess", "poker")   # esports + games: not counted
 # --------------------------------------------------------
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -80,9 +83,32 @@ def log(kind, who, wallet, bet, note):
 
 # ---------------- Helpers ----------------
 
+LEAGUES = set()   # Polymarket's official league codes (atp, fifwc, lal, bun, ...), loaded once a run
+WALLET_LIST_VERSION = 2   # bump to force a fresh wallet list when the picking logic changes
+
+
+def load_leagues():
+    """Polymarket starts every sports market's address with its league code
+    (atp-..., fifwc-..., lal-...). Its /sports list gives all of them."""
+    if not USE_POLYMARKET_LEAGUES or LEAGUES:
+        return
+    try:
+        codes = {str(x.get("sport") or "").lower() for x in as_list(get_json(f"{GAMMA}/sports"))}
+        LEAGUES.update(codes - set(SKIP_LEAGUES) - {""})
+        print(f"Loaded {len(LEAGUES)} Polymarket sports leagues")
+    except Exception as e:
+        print("Couldn't load Polymarket's league list, using SPORTS_TAGS only:", e)
+
+
 def is_sports(row):
-    text = " ".join(str(row.get(k) or "") for k in
-                    ("slug", "eventSlug", "event_slug", "title", "category")).lower()
+    slugs = [str(row.get(k) or "").lower() for k in ("slug", "eventSlug", "event_slug")]
+    for s in slugs:
+        lead = s.split("-")[0]
+        if lead in SKIP_LEAGUES or "-".join(s.split("-")[:2]) in SKIP_LEAGUES:
+            return False
+        if lead in LEAGUES:
+            return True
+    text = " ".join(slugs + [str(row.get(k) or "") for k in ("title", "category")]).lower()
     return any(t in text.replace("_", "-") for t in SPORTS_TAGS)
 
 
@@ -164,21 +190,26 @@ def stamp():
 # ---------------- Step 1: find the sharp wallets ----------------
 
 def candidate_wallets():
-    """Pull a big pool of profitable wallets from the leaderboards."""
+    """Pull a big pool of profitable wallets from the leaderboards: Polymarket's SPORTS
+    leaderboard first (that's where sports bettors are), then the overall one."""
     pool, famous = {}, []
-    for period in ("all", "month", "week", "day"):
-        try:
-            rows = pages(f"{DATA}/v2/leaderboard", {"time_period": period, "sort_by": "PNL"}, 1000)
-        except Exception as e:
-            print(f"Leaderboard {period} failed: {e}")
-            continue
-        for r in rows:
-            w = wallet_of(r)
-            if not w:
+    for board in ("sports", "overall"):
+        before = len(pool)
+        for period in ("all", "month", "week", "day"):
+            try:
+                rows = pages(f"{DATA}/v2/leaderboard",
+                             {"time_period": period, "sort_by": "PNL", "category": board}, 1000)
+            except Exception as e:
+                print(f"Leaderboard {board}/{period} failed: {e}")
                 continue
-            pool.setdefault(w, r.get("user_name") or r.get("userName") or r.get("name") or w[:10])
-            if period == "all":
-                famous.append(w)
+            for r in rows:
+                w = wallet_of(r)
+                if not w:
+                    continue
+                pool.setdefault(w, r.get("user_name") or r.get("userName") or r.get("name") or w[:10])
+                if board == "sports" and period == "all":
+                    famous.append(w)
+        print(f"  {board} leaderboard added {len(pool) - before} candidates")
     if not pool:
         raise RuntimeError("Polymarket leaderboard returned nobody - the API may have changed")
     if os.path.exists(MANUAL_FILE):
@@ -305,14 +336,15 @@ def refresh_wallets():
     picked = graded[:NUM_WALLETS]
     for i, g in enumerate(picked):
         g["tier"] = "A" if i < TOP_TIER else "B"
-    save(WALLETS_FILE, {"updated": now_utc().isoformat(), "wallets": picked})
-    print(f"Following {len(picked)} wallets")
+    save(WALLETS_FILE, {"updated": now_utc().isoformat(), "version": WALLET_LIST_VERSION,
+                        "candidates": len(pool), "wallets": picked})
+    print(f"Following {len(picked)} wallets (out of {len(pool)} candidates)")
     return picked
 
 
 def get_wallets():
     data = load(WALLETS_FILE, None)
-    if data and data.get("wallets"):
+    if data and data.get("wallets") and data.get("version") == WALLET_LIST_VERSION:
         age = now_utc() - datetime.fromisoformat(data["updated"])
         if age.total_seconds() < REFRESH_HOURS * 3600:
             return data["wallets"]
@@ -808,6 +840,7 @@ setTimeout(()=>location.reload(),300000);
 
 
 def main():
+    load_leagues()
     wallets = get_wallets()
     copies = load_copies()
     state = load(STATE_FILE, {})

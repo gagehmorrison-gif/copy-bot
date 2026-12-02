@@ -43,4 +43,11 @@ jobs:
           path: _site
       - name: Publish dashboard
         id: deploy
+        continue-on-error: true   # GitHub sometimes can't see the upload for a few seconds
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying publish
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - name: Publish dashboard (retry)
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4

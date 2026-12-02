@@ -1,4 +1,70 @@
 {
-  "updated": "2026-12-02T18:20:40.935452+00:00",
-  "wallets": []
+  "updated": "2026-12-02T18:34:07.247184+00:00",
+  "wallets": [
+    {
+      "profit": 30852,
+      "closed_bets": 507,
+      "win_rate": 0.499,
+      "good_months": 1.0,
+      "months": 8,
+      "roi": 0.743,
+      "skill": 19.57,
+      "wallet": "0x54a2c4cfc4332d831acc3f5a860d6540982c1d43",
+      "name": "Oliveira39",
+      "score": 19.57,
+      "tier": "A"
+    },
+    {
+      "profit": 25379,
+      "closed_bets": 305,
+      "win_rate": 0.826,
+      "good_months": 0.75,
+      "months": 8,
+      "roi": 0.163,
+      "skill": 9.57,
+      "wallet": "0xed61f86bb5298d2f27c21c433ce58d80b88a9aa3",
+      "name": "ewww1",
+      "score": 9.57,
+      "tier": "A"
+    },
+    {
+      "profit": 301212,
+      "closed_bets": 333,
+      "win_rate": 0.7,
+      "good_months": 0.75,
+      "months": 8,
+      "roi": 0.033,
+      "skill": 7.12,
+      "wallet": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+      "name": "Moneyloverman",
+      "score": 7.12,
+      "tier": "A"
+    },
+    {
+      "profit": 373008,
+      "closed_bets": 461,
+      "win_rate": 0.499,
+      "good_months": 0.75,
+      "months": 24,
+      "roi": 0.227,
+      "skill": 6.23,
+      "wallet": "0xf65506e2d5f55279d77bd67d3c80af6882ad7ea4",
+      "name": "piratesfan1313",
+      "score": 6.23,
+      "tier": "A"
+    },
+    {
+      "profit": 112972,
+      "closed_bets": 802,
+      "win_rate": 0.479,
+      "good_months": 0.75,
+      "months": 12,
+      "roi": 0.144,
+      "skill": 3.21,
+      "wallet": "0x53ecc53e7a69aad0e6dda60264cc2e363092df91",
+      "name": "0x53eCc53E7",
+      "score": 3.21,
+      "tier": "A"
+    }
+  ]
 }

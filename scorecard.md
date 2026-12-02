@@ -1,5 +1,5 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-02 18:20 UTC — following 0 wallets_
+_Last updated 2026-12-02 18:34 UTC — following 5 wallets_
 
 ## The big picture
 - **Finished copies:** 0  |  **Still open:** 0
@@ -25,3 +25,8 @@ _Last updated 2026-12-02 18:20 UTC — following 0 wallets_
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |
 |---|---|---|---|---|---|---|---|
+| A | Oliveira39 | 19.57 | $30,852 | 74.3c | 507 | 50% | 100% |
+| A | ewww1 | 9.57 | $25,379 | 16.3c | 305 | 83% | 75% |
+| A | Moneyloverman | 7.12 | $301,212 | 3.3c | 333 | 70% | 75% |
+| A | piratesfan1313 | 6.23 | $373,008 | 22.7c | 461 | 50% | 75% |
+| A | 0x53eCc53E7 | 3.21 | $112,972 | 14.4c | 802 | 48% | 75% |

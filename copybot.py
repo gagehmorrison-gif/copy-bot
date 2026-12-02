@@ -20,6 +20,7 @@ import time
 import urllib.parse
 import urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 # ---------------- Settings you can tweak ----------------
@@ -73,16 +74,35 @@ FIELDS = [
 # ---------------- Helpers ----------------
 
 def is_sports(row):
-    text = " ".join(str(row.get(k) or "") for k in ("slug", "eventSlug", "title", "category")).lower()
+    text = " ".join(str(row.get(k) or "") for k in
+                    ("slug", "eventSlug", "event_slug", "title", "category")).lower()
     return any(t in text.replace("_", "-") for t in SPORTS_TAGS)
 
 
 def market_info(condition_id):
-    try:
-        m = as_list(get_json(f"{GAMMA}/markets", {"condition_ids": condition_id}))
-        return m[0] if m else {}
-    except Exception:
-        return {}
+    """Gamma hides finished markets unless closed=true is asked for, so try both."""
+    for extra in ({}, {"closed": "true"}):
+        try:
+            m = as_list(get_json(f"{GAMMA}/markets", {"condition_ids": condition_id, **extra}))
+            if m:
+                return m[0]
+        except Exception:
+            pass
+    return {}
+
+
+def pages(url, params, max_rows, page_size=500):
+    """Data API v2 pages with a cursor (offset was removed)."""
+    out, params = [], dict(params, limit=min(page_size, max_rows))
+    while len(out) < max_rows:
+        d = get_json(url, params)
+        out += as_list(d)
+        cur = (d.get("pagination") or {}).get("next_cursor") if isinstance(d, dict) else None
+        if not cur:
+            break
+        params = {k: v for k, v in params.items() if k != "limit"}
+        params["cursor"] = cur
+    return out[:max_rows]
 
 
 def get_json(url, params=None):
@@ -110,7 +130,8 @@ def as_list(x):
 
 
 def wallet_of(row):
-    return (row.get("proxyWallet") or row.get("address") or row.get("user") or "").lower()
+    return (row.get("user_id") or row.get("proxy_wallet") or row.get("proxyWallet")
+            or row.get("address") or row.get("user") or "").lower()
 
 
 def load(path, default):
@@ -138,23 +159,21 @@ def stamp():
 def candidate_wallets():
     """Pull a big pool of profitable wallets from the leaderboards."""
     pool, famous = {}, []
-    for period in ("ALL", "MONTH", "WEEK", "DAY"):
-        for offset in range(0, 1000, 50):
-            try:
-                rows = as_list(get_json(f"{DATA}/v1/leaderboard", {
-                    "timePeriod": period, "orderBy": "PNL", "limit": 50, "offset": offset}))
-            except Exception as e:
-                print(f"Leaderboard {period} failed at {offset}: {e}")
-                break
-            if not rows:
-                break
-            for r in rows:
-                w = wallet_of(r)
-                if not w:
-                    continue
-                pool.setdefault(w, r.get("userName") or r.get("name") or w[:10])
-                if period == "ALL":
-                    famous.append(w)
+    for period in ("all", "month", "week", "day"):
+        try:
+            rows = pages(f"{DATA}/v2/leaderboard", {"time_period": period, "sort_by": "PNL"}, 1000)
+        except Exception as e:
+            print(f"Leaderboard {period} failed: {e}")
+            continue
+        for r in rows:
+            w = wallet_of(r)
+            if not w:
+                continue
+            pool.setdefault(w, r.get("user_name") or r.get("userName") or r.get("name") or w[:10])
+            if period == "all":
+                famous.append(w)
+    if not pool:
+        raise RuntimeError("Polymarket leaderboard returned nobody - the API may have changed")
     if os.path.exists(MANUAL_FILE):
         for line in open(MANUAL_FILE):
             w = line.strip().lower()
@@ -164,29 +183,30 @@ def candidate_wallets():
 
 
 def closed_bets(wallet):
+    """Every finished bet, newest first. 'CLOSED' alone leaves out losing bets the wallet
+    never cashed out (they sit as 'REDEEMABLE'), which would make losers look sharp,
+    so both are pulled and graded on total profit."""
     out = []
-    for offset in range(0, 1000, 50):
+    for status in ("CLOSED", "REDEEMABLE"):
         try:
-            rows = as_list(get_json(f"{DATA}/closed-positions", {
-                "user": wallet, "limit": 50, "offset": offset}))
+            out += pages(f"{DATA}/v2/positions", {
+                "user": wallet, "status": status, "sort_by": "TIMESTAMP"}, 1000)
         except Exception:
-            break
-        out += rows
-        if len(rows) < 50:
-            break
-    return out
+            pass
+    out.sort(key=lambda b: b.get("last_event_at") or 0, reverse=True)
+    return out[:1000]
 
 
 def looks_like_market_maker(wallet):
     """Market makers buy both sides of the same market. Real bettors mostly don't."""
     try:
-        trades = as_list(get_json(f"{DATA}/trades", {"user": wallet, "limit": 500}))
+        trades = as_list(get_json(f"{DATA}/v2/trades", {"user": wallet, "limit": 500}))
     except Exception:
         return False
     sides = defaultdict(set)
     for t in trades:
         if str(t.get("side", "")).upper() == "BUY":
-            sides[t.get("conditionId")].add(t.get("outcomeIndex"))
+            sides[t.get("condition_id")].add(t.get("outcome_index"))
     if not sides:
         return False
     both = sum(1 for s in sides.values() if len(s) > 1)
@@ -208,9 +228,9 @@ def grade_wallet(wallet):
     by_month = defaultdict(float)
     newest = 0
     for b in bets:
-        pnl = float(b.get("realizedPnl") or 0)
-        price = float(b.get("avgPrice") or 0)
-        shares = float(b.get("totalBought") or 0)
+        pnl = float(b.get("total_pnl") or 0)
+        price = float(b.get("avg_price") or 0)
+        shares = float(b.get("total_size") or 0)
         total += pnl
         biggest = max(biggest, pnl)
         staked += price * shares
@@ -218,7 +238,7 @@ def grade_wallet(wallet):
         if 0 < price < 1:
             expected += price
             variance += price * (1 - price)
-        ts = b.get("timestamp") or b.get("endDate")
+        ts = b.get("last_event_at") or b.get("end_date")
         try:
             ts = int(ts)
             ts = ts if ts < 1e12 else ts / 1000
@@ -248,14 +268,23 @@ def grade_wallet(wallet):
             "months": months, "roi": round(roi, 3), "skill": round(skill, 2)}
 
 
+def safe_grade(wallet):
+    try:
+        return grade_wallet(wallet)
+    except Exception as e:
+        print("  couldn't grade", wallet, e)
+        return None
+
+
 def refresh_wallets():
     pool, famous = candidate_wallets()
     print(f"Checking {len(pool)} candidate wallets...")
+    todo = [w for w in pool if w not in famous]
+    with ThreadPoolExecutor(max_workers=8) as ex:   # 8 at a time so the first run fits in time
+        grades = dict(zip(todo, ex.map(safe_grade, todo)))
     graded = []
     for w, name in pool.items():
-        if w in famous:
-            continue
-        g = grade_wallet(w)
+        g = grades.get(w)
         if not g:
             continue
         if looks_like_market_maker(w):
@@ -283,16 +312,22 @@ def get_wallets():
     try:
         return refresh_wallets()
     except Exception as e:
+        if not (data or {}).get("wallets"):
+            raise   # no old list to fall back on: fail the run so it shows a red X
         print("Wallet refresh failed, keeping old list:", e)
-        return (data or {}).get("wallets", [])
+        return data["wallets"]
 
 
 # ---------------- Step 2-4: copy, close, settle ----------------
 
 def price_now(token_id, side):
     """side='BUY' -> what we'd pay. side='SELL' -> what we'd get."""
+    # The CLOB's /price names the side of the resting order: side=SELL is the best ask
+    # (what a buyer pays), side=BUY is the best bid (what a seller gets). So flip it.
+    book_side = "SELL" if side == "BUY" else "BUY"
     try:
-        return float(get_json(f"{CLOB}/price", {"token_id": token_id, "side": side})["price"])
+        p = float(get_json(f"{CLOB}/price", {"token_id": token_id, "side": book_side})["price"])
+        return p if p > 0 else None   # 0 means nobody is offering that side
     except Exception:
         return None
 
@@ -330,7 +365,7 @@ def check_wallets(wallets, copies, state):
         w, name = wal["wallet"], wal["name"]
         last = state.get(w, 0)
         try:
-            trades = as_list(get_json(f"{DATA}/trades", {"user": w, "limit": 100}))
+            trades = as_list(get_json(f"{DATA}/v2/trades", {"user": w, "limit": 100}))
         except Exception as e:
             print("Couldn't get trades for", name, e)
             continue
@@ -341,7 +376,7 @@ def check_wallets(wallets, copies, state):
         if first_run or not last:
             continue  # first time seeing this wallet: just mark where we are, don't copy old trades
         for t in new:
-            token = str(t.get("asset"))
+            token = str(t.get("token_id") or t.get("asset"))
             side = str(t.get("side", "")).upper()
             their_price = float(t.get("price") or 0)
             their_bet = float(t.get("size") or 0) * their_price
@@ -356,7 +391,7 @@ def check_wallets(wallets, copies, state):
                 continue
             if SPORTS_ONLY and not is_sports(t):
                 continue
-            info = market_info(t.get("conditionId"))
+            info = market_info(t.get("condition_id"))
             vol = float(info.get("volumeNum") or info.get("volume") or 0)
             if info and vol < MIN_MARKET_VOLUME:
                 print(f"  skipped (small market ${vol:,.0f}): {t.get('title')}")
@@ -385,7 +420,7 @@ def check_wallets(wallets, copies, state):
             c = {
                 "copied_at": stamp(), "wallet": w, "wallet_name": name,
                 "market": t.get("title"), "outcome": t.get("outcome"),
-                "condition_id": t.get("conditionId"), "outcome_index": t.get("outcomeIndex"),
+                "condition_id": t.get("condition_id"), "outcome_index": t.get("outcome_index"),
                 "token_id": token, "their_price": round(their_price, 3),
                 "our_price": round(ours, 3), "their_bet": round(their_bet),
                 "stake": stake, "status": "open", "exit_price": "", "profit": "", "closed_at": "",
@@ -400,14 +435,11 @@ def settle(copies):
     for c in copies:
         if c["status"] != "open":
             continue
-        try:
-            m = as_list(get_json(f"{GAMMA}/markets", {"condition_ids": c["condition_id"]}))
-        except Exception:
-            continue
-        if not m or not m[0].get("closed"):
+        m = market_info(c["condition_id"])
+        if not m or not m.get("closed"):
             continue
         try:
-            prices = [float(x) for x in json.loads(m[0].get("outcomePrices") or "[]")]
+            prices = [float(x) for x in json.loads(m.get("outcomePrices") or "[]")]
             idx = int(c["outcome_index"])
         except Exception:
             continue

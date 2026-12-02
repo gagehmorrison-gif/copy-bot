@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  pages: write      # publish the dashboard directly (skips GitHub's flaky Jekyll builder)
+  id-token: write
 
 concurrency:
   group: copybot
@@ -16,6 +18,9 @@ jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,3 +36,11 @@ jobs:
           git diff --cached --quiet || git commit -m "Copy bot update $(date -u +'%Y-%m-%d %H:%M')"
           git pull --rebase || true
           git push
+      - name: Prepare dashboard
+        run: mkdir -p _site && cp index.html _site/ && touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Publish dashboard
+        id: deploy
+        uses: actions/deploy-pages@v4

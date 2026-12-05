@@ -1,1 +1,2 @@
 copied_at,wallet,wallet_name,market,outcome,condition_id,outcome_index,token_id,their_price,our_price,their_bet,stake,status,exit_price,profit,closed_at,event_slug
+2026-12-05 19:35,0xcb7ff0ad390ca732ff9d54f5f6da58888046824b,silentvector10,Will Manchester City FC win on 2026-12-05?,Yes,0x5c8415149fef705a2c884d7e40ab73a1933c8f554fa30fccb22719b76f538899,0,100469853602620301353947952205211712456839918014521318310255594546616133205354,0.47,0.48,487,25.0,open,,,,epl-bre-mac-2026-12-05

@@ -1,11 +1,11 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-05 19:35 UTC — following 38 wallets_
+_Last updated 2026-12-06 01:15 UTC — following 38 wallets_
 
 ## The big picture
-- **Finished copies:** 0  |  **Still open:** 1
-- **Record:** 0 wins, 0 losses
-- **Paper bankroll:** $1,000.00 (started at $1,000)
-- **Paper profit:** $0.00 on $0.00 bet
+- **Finished copies:** 1  |  **Still open:** 0
+- **Record:** 0 wins, 1 losses
+- **Paper bankroll:** $975.00 (started at $1,000)
+- **Paper profit:** $-25.00 on $25.00 bet (**-100.0%**)
 - **Average price jump before we got in:** 1.0¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
@@ -13,15 +13,16 @@ _Last updated 2026-12-05 19:35 UTC — following 38 wallets_
 ## How each wallet is doing for you
 | Wallet | Finished copies | Profit |
 |---|---|---|
+| silentvector10 | 1 | $-25.00 |
 
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ❌ | silentvector10 | Yes — Will Manchester City FC win on 2026-12-05? | 0.48 | 0.0 | -25.0 |
 
 ## Open copies
 | Wallet | Bet | They paid | We paid |
 |---|---|---|---|
-| silentvector10 | Yes — Will Manchester City FC win on 2026-12-05? | 0.47 | 0.48 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

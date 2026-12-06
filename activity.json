@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-06 01:15",
+    "k": "lost",
+    "who": "silentvector10",
+    "w": "0xcb7ff0ad390ca732ff9d54f5f6da58888046824b",
+    "m": "Yes \u2014 Will Manchester City FC win on 2026-12-05?",
+    "n": "Game over: -25.00"
+  },
+  {
+    "at": "2026-12-06 01:15",
+    "k": "skip",
+    "who": "Wldntulike2know",
+    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
+    "m": "Miami (FL) \u2014 Wake Forest vs. Miami (FL)",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-05 19:35",
     "k": "copy",
     "who": "silentvector10",

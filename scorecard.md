@@ -1,12 +1,12 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-06 09:08 UTC — following 40 wallets_
+_Last updated 2026-12-06 12:40 UTC — following 40 wallets_
 
 ## The big picture
-- **Finished copies:** 1  |  **Still open:** 0
+- **Finished copies:** 1  |  **Still open:** 2
 - **Record:** 0 wins, 1 losses
 - **Paper bankroll:** $975.00 (started at $1,000)
 - **Paper profit:** $-25.00 on $25.00 bet (**-100.0%**)
-- **Average price jump before we got in:** 1.0¢
+- **Average price jump before we got in:** 0.7¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
 
@@ -23,6 +23,8 @@ _Last updated 2026-12-06 09:08 UTC — following 40 wallets_
 ## Open copies
 | Wallet | Bet | They paid | We paid |
 |---|---|---|---|
+| 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | Yes — Exact Score: ADO Den Haag 0 - 0 SBV Excelsior? | 0.95 | 0.94 |
+| 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | Under — ADO Den Haag vs. SBV Excelsior: O/U 2.5 | 0.47 | 0.49 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

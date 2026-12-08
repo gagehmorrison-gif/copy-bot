@@ -1,12 +1,12 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-07 16:16 UTC — following 39 wallets_
+_Last updated 2026-12-08 05:11 UTC — following 39 wallets_
 
 ## The big picture
-- **Finished copies:** 1  |  **Still open:** 2
-- **Record:** 0 wins, 1 losses
-- **Paper bankroll:** $975.00 (started at $1,000)
-- **Paper profit:** $-25.00 on $25.00 bet (**-100.0%**)
-- **Average price jump before we got in:** 0.7¢
+- **Finished copies:** 2  |  **Still open:** 2
+- **Record:** 0 wins, 2 losses
+- **Paper bankroll:** $940.18 (started at $1,000)
+- **Paper profit:** $-59.82 on $73.75 bet (**-81.1%**)
+- **Average price jump before we got in:** -6.0¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
 
@@ -14,10 +14,12 @@ _Last updated 2026-12-07 16:16 UTC — following 39 wallets_
 | Wallet | Finished copies | Profit |
 |---|---|---|
 | silentvector10 | 1 | $-25.00 |
+| Parkan312 | 1 | $-34.82 |
 
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ❌ | Parkan312 | Under 2.5 — Martin Landaluce vs. Joel Schwaerzler: Total Sets O/U 2.5 | 0.14 | 0.04 | -34.82 |
 | ❌ | silentvector10 | Yes — Will Manchester City FC win on 2026-12-05? | 0.48 | 0.0 | -25.0 |
 
 ## Open copies

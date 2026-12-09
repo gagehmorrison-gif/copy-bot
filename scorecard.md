@@ -1,11 +1,11 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-09 02:11 UTC — following 41 wallets_
+_Last updated 2026-12-09 14:52 UTC — following 41 wallets_
 
 ## The big picture
-- **Finished copies:** 2  |  **Still open:** 2
-- **Record:** 0 wins, 2 losses
-- **Paper bankroll:** $940.18 (started at $1,000)
-- **Paper profit:** $-59.82 on $73.75 bet (**-81.1%**)
+- **Finished copies:** 3  |  **Still open:** 1
+- **Record:** 1 wins, 2 losses
+- **Paper bankroll:** $943.29 (started at $1,000)
+- **Paper profit:** $-56.71 on $122.50 bet (**-46.3%**)
 - **Average price jump before we got in:** -6.0¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
@@ -13,6 +13,7 @@ _Last updated 2026-12-09 02:11 UTC — following 41 wallets_
 ## How each wallet is doing for you
 | Wallet | Finished copies | Profit |
 |---|---|---|
+| 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | silentvector10 | 1 | $-25.00 |
 | Parkan312 | 1 | $-34.82 |
 
@@ -20,12 +21,12 @@ _Last updated 2026-12-09 02:11 UTC — following 41 wallets_
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
 | ❌ | Parkan312 | Under 2.5 — Martin Landaluce vs. Joel Schwaerzler: Total Sets O/U 2.5 | 0.14 | 0.04 | -34.82 |
+| ✅ | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | Yes — Exact Score: ADO Den Haag 0 - 0 SBV Excelsior? | 0.94 | 1.0 | 3.11 |
 | ❌ | silentvector10 | Yes — Will Manchester City FC win on 2026-12-05? | 0.48 | 0.0 | -25.0 |
 
 ## Open copies
 | Wallet | Bet | They paid | We paid |
 |---|---|---|---|
-| 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | Yes — Exact Score: ADO Den Haag 0 - 0 SBV Excelsior? | 0.95 | 0.94 |
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | Under — ADO Den Haag vs. SBV Excelsior: O/U 2.5 | 0.47 | 0.49 |
 
 ## Wallets being followed

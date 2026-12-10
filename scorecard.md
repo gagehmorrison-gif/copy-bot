@@ -1,12 +1,12 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-10 05:33 UTC — following 40 wallets_
+_Last updated 2026-12-10 21:05 UTC — following 40 wallets_
 
 ## The big picture
-- **Finished copies:** 3  |  **Still open:** 1
+- **Finished copies:** 3  |  **Still open:** 2
 - **Record:** 1 wins, 2 losses
 - **Paper bankroll:** $943.29 (started at $1,000)
 - **Paper profit:** $-56.71 on $122.50 bet (**-46.3%**)
-- **Average price jump before we got in:** -6.0¢
+- **Average price jump before we got in:** -4.6¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
 
@@ -28,6 +28,7 @@ _Last updated 2026-12-10 05:33 UTC — following 40 wallets_
 | Wallet | Bet | They paid | We paid |
 |---|---|---|---|
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | Under — ADO Den Haag vs. SBV Excelsior: O/U 2.5 | 0.47 | 0.49 |
+| piratesfan1313 | Yes — Will Manchester City win the 2026-27 UEFA Champions League Championship? | 0.052 | 0.063 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

@@ -1,5 +1,197 @@
 [
   {
+    "at": "2026-12-12 19:42",
+    "k": "lost",
+    "who": "Wldntulike2know",
+    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
+    "m": "Spurs \u2014 Spurs vs. Celtics",
+    "n": "Game over: -23.58"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "Under \u2014 FC Hradec Kr\u00e1lov\u00e9 vs. FC Zbrojovka Brno: FC Hradec Kr\u00e1lov\u00e9 O/U 1.5",
+    "n": "Market too small ($1,098 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "No \u2014 Will Bulls win?",
+    "n": "Market too small ($6,820 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "Under \u2014 SK Artis Brno vs. FC Ban\u00edk Ostrava: O/U 7.5",
+    "n": "Market too small ($7,181 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "Under \u2014 SK Artis Brno vs. FC Ban\u00edk Ostrava: O/U 7.5",
+    "n": "Market too small ($7,181 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "Under \u2014 SK Artis Brno vs. FC Ban\u00edk Ostrava: O/U 7.5",
+    "n": "Market too small ($7,181 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "Under \u2014 SK Artis Brno vs. FC Ban\u00edk Ostrava: O/U 7.5",
+    "n": "Market too small ($7,181 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "Nuria Brancaccio \u2014 W50 Punta Cana: Nuria Brancaccio vs Yara Bartashevich",
+    "n": "Market too small ($6,354 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "sold",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "KK Crvena Zvezda \u2014 KK Crvena Zvezda vs. Borac",
+    "n": "They sold, so we sold at 0.51 (-0.45)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "copy",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "KK Crvena Zvezda \u2014 KK Crvena Zvezda vs. Borac",
+    "n": "They bet $500 at 0.57. We bet $23.58 at 0.52"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "Nomadxl",
+    "w": "0x6b79d34cc35654a03253d611abbbaaf5f24ab1be",
+    "m": "Yes \u2014 Will Melbourne Victory FC win on 2026-12-12?",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "Nomadxl",
+    "w": "0x6b79d34cc35654a03253d611abbbaaf5f24ab1be",
+    "m": "Yes \u2014 Will Sydney FC win on 2026-12-11?",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "copy",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Yes \u2014 Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion?",
+    "n": "They bet $801 at 0.11. We bet $23.58 at 0.12"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Pacers \u2014 Pistons vs. Pacers",
+    "n": "Market too small ($4,967 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Yes \u2014 Will Sport Lisboa e Benfica win on 2026-12-10?",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "arman1969",
+    "w": "0xeda67a7fbbc9153b1163cce738eea503ec9c84c5",
+    "m": "Under \u2014 FK \u017deleziarne Podbrezov\u00e1 vs. M\u0160K \u017dilina: O/U 6.5",
+    "n": "Market too small ($5,469 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "arman1969",
+    "w": "0xeda67a7fbbc9153b1163cce738eea503ec9c84c5",
+    "m": "Martin Landaluce \u2014 Next Gen ATP Finals, Final Stage: Martin Landaluce vs Rei Sakamoto",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973",
+    "w": "0x465ace6ef4d7e4c09bdb0fad52ef7016286ec619",
+    "m": "OKK Beograd \u2014 Kk Cacak 94 vs. OKK Beograd",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973",
+    "w": "0x465ace6ef4d7e4c09bdb0fad52ef7016286ec619",
+    "m": "FMP \u2014 FMP vs. Cedevita Olimpija",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973",
+    "w": "0x465ace6ef4d7e4c09bdb0fad52ef7016286ec619",
+    "m": "Cedevita Olimpija \u2014 Spread: Cedevita Olimpija (-4.5)",
+    "n": "Market too small ($8,596 traded)"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973",
+    "w": "0x465ace6ef4d7e4c09bdb0fad52ef7016286ec619",
+    "m": "FMP \u2014 FMP vs. Cedevita Olimpija",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "copy",
+    "who": "0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973",
+    "w": "0x465ace6ef4d7e4c09bdb0fad52ef7016286ec619",
+    "m": "Partizan \u2014 Partizan vs. Spartak Subotica",
+    "n": "They bet $433 at 0.69. We bet $47.16 at 0.52"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "Parkan312",
+    "w": "0xe8ca3f758c93f44f3ec210542ab78afb7c0bcccb",
+    "m": "Bkk Radnicki Belgrade \u2014 Bkk Radnicki Belgrade vs. Kk Tamis",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-12 19:42",
+    "k": "skip",
+    "who": "Parkan312",
+    "w": "0xe8ca3f758c93f44f3ec210542ab78afb7c0bcccb",
+    "m": "OKK Beograd \u2014 Kk Cacak 94 vs. OKK Beograd",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-12 04:00",
     "k": "skip",
     "who": "spx11",
@@ -1406,197 +1598,5 @@
     "w": "0xe8ca3f758c93f44f3ec210542ab78afb7c0bcccb",
     "m": "HNK Hajduk Split \u2014 Spread: HNK Hajduk Split (-1.5)",
     "n": "Market too small ($5,367 traded)"
-  },
-  {
-    "at": "2026-12-05 03:17",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "Madison Sieg \u2014 W35 Boca Raton, FL: Adla Lopez vs Madison Sieg",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-05 03:17",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "Madison Sieg \u2014 W35 Boca Raton, FL: Adla Lopez vs Madison Sieg",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-04 21:36",
-    "k": "skip",
-    "who": "Erick2307",
-    "w": "0x464f0d8262a0b30caeb2dae094453fd6e40301b7",
-    "m": "Carlos Maria Zarate \u2014 Temuco: Carlos Maria Zarate vs Igor Ribeiro Marcondes",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-04 21:36",
-    "k": "skip",
-    "who": "Erick2307",
-    "w": "0x464f0d8262a0b30caeb2dae094453fd6e40301b7",
-    "m": "Carlos Maria Zarate \u2014 Temuco: Carlos Maria Zarate vs Igor Ribeiro Marcondes",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-04 21:36",
-    "k": "skip",
-    "who": "Erick2307",
-    "w": "0x464f0d8262a0b30caeb2dae094453fd6e40301b7",
-    "m": "Carlos Maria Zarate \u2014 Temuco: Carlos Maria Zarate vs Igor Ribeiro Marcondes",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-04 21:36",
-    "k": "skip",
-    "who": "Erick2307",
-    "w": "0x464f0d8262a0b30caeb2dae094453fd6e40301b7",
-    "m": "Carlos Maria Zarate \u2014 Temuco: Carlos Maria Zarate vs Igor Ribeiro Marcondes",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-04 21:36",
-    "k": "skip",
-    "who": "Erick2307",
-    "w": "0x464f0d8262a0b30caeb2dae094453fd6e40301b7",
-    "m": "Carlos Maria Zarate \u2014 Temuco: Carlos Maria Zarate vs Igor Ribeiro Marcondes",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-04 21:36",
-    "k": "skip",
-    "who": "MrClaude11",
-    "w": "0x820a0e91fdf03907ff7d05d0145f9d326f16ca12",
-    "m": "Bengals \u2014 Spread: Bengals (-6.5)",
-    "n": "Market too small ($22,298 traded)"
-  },
-  {
-    "at": "2026-12-04 21:35",
-    "k": "skip",
-    "who": "Stavenson",
-    "w": "0xf5fe759cece500f58a431ef8dacea321f6e3e23d",
-    "m": "Felipe Meligeni Alves \u2014 Bogota 2: Nicolas Jarry vs Felipe Meligeni Alves",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-04 21:35",
-    "k": "skip",
-    "who": "Stavenson",
-    "w": "0xf5fe759cece500f58a431ef8dacea321f6e3e23d",
-    "m": "Over 2.5 \u2014 Nicolas Jarry vs. Felipe Meligeni Alves: Total Sets O/U 2.5",
-    "n": "Market too small ($6,840 traded)"
-  },
-  {
-    "at": "2026-12-04 21:35",
-    "k": "skip",
-    "who": "Stavenson",
-    "w": "0xf5fe759cece500f58a431ef8dacea321f6e3e23d",
-    "m": "Felipe Meligeni Alves \u2014 Bogota 2: Nicolas Jarry vs Felipe Meligeni Alves",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-04 21:35",
-    "k": "skip",
-    "who": "Stavenson",
-    "w": "0xf5fe759cece500f58a431ef8dacea321f6e3e23d",
-    "m": "Under \u2014 Jarry vs. Alves: Match O/U 22.5",
-    "n": "Market too small ($6,877 traded)"
-  },
-  {
-    "at": "2026-12-04 21:35",
-    "k": "skip",
-    "who": "Stavenson",
-    "w": "0xf5fe759cece500f58a431ef8dacea321f6e3e23d",
-    "m": "Felipe Meligeni Alves \u2014 Set Handicap: Felipe Meligeni Alves (-1.5) vs Nicolas Jarry (+1.5)",
-    "n": "Market too small ($1,767 traded)"
-  },
-  {
-    "at": "2026-12-04 03:02",
-    "k": "skip",
-    "who": "ebglyss",
-    "w": "0x670d76669e567a24a9876f92310436d029020825",
-    "m": "Rams \u2014 Chiefs vs. Rams",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-04 00:47",
-    "k": "skip",
-    "who": "Erick2307",
-    "w": "0x464f0d8262a0b30caeb2dae094453fd6e40301b7",
-    "m": "Yes \u2014 Will CD San Antonio Bulo Bulo win on 2026-12-03?",
-    "n": "Market too small ($19,940 traded)"
-  },
-  {
-    "at": "2026-12-03 16:36",
-    "k": "skip",
-    "who": "0x332a020cfAB56b019B470cA47B63fDA745D6c9a2-1724751213873",
-    "w": "0x332a020cfab56b019b470ca47b63fda745d6c9a2",
-    "m": "Daniel Siniakov \u2014 Trnava: Daniel Siniakov vs Matthew William Donald",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-03 16:36",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "Tatjana Maria \u2014 Quito: Tatjana Maria vs Laura Pigossi",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-03 16:36",
-    "k": "skip",
-    "who": "novason1",
-    "w": "0x88b533e49c534a3dce0452ddb337dd85ac2aa041",
-    "m": "Daniel Siniakov \u2014 Trnava: Daniel Siniakov vs Matthew William Donald",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-03 12:47",
-    "k": "skip",
-    "who": "0x332a020cfAB56b019B470cA47B63fDA745D6c9a2-1724751213873",
-    "w": "0x332a020cfab56b019b470ca47b63fda745d6c9a2",
-    "m": "Lui Maxted \u2014 Trnava: Lui Maxted vs Vadym Ursu",
-    "n": "Market too small ($267 traded)"
-  },
-  {
-    "at": "2026-12-03 12:47",
-    "k": "skip",
-    "who": "0x332a020cfAB56b019B470cA47B63fDA745D6c9a2-1724751213873",
-    "w": "0x332a020cfab56b019b470ca47b63fda745d6c9a2",
-    "m": "Lui Maxted \u2014 Trnava: Lui Maxted vs Vadym Ursu",
-    "n": "Market too small ($267 traded)"
-  },
-  {
-    "at": "2026-12-03 12:47",
-    "k": "skip",
-    "who": "0x332a020cfAB56b019B470cA47B63fDA745D6c9a2-1724751213873",
-    "w": "0x332a020cfab56b019b470ca47b63fda745d6c9a2",
-    "m": "Michael Vrbensky \u2014 Trnava: Tadeas Paroulek vs Michael Vrbensky",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-03 12:47",
-    "k": "skip",
-    "who": "NoAddress",
-    "w": "0xfb038b47ffa7d44836836c7923270bddd5671a23",
-    "m": "Jensi Dipakbhai Kanabar \u2014 W15 Gurugram: Zeel Desai vs Jensi Dipakbhai Kanabar",
-    "n": "Market too small ($21,817 traded)"
-  },
-  {
-    "at": "2026-12-03 06:00",
-    "k": "skip",
-    "who": "NoAddress",
-    "w": "0xfb038b47ffa7d44836836c7923270bddd5671a23",
-    "m": "Nikola Djosic \u2014 M15 Gwalior: Nikola Djosic vs Makar Krivoshchekov",
-    "n": "Market too small ($2,257 traded)"
-  },
-  {
-    "at": "2026-12-03 01:16",
-    "k": "skip",
-    "who": "Wldntulike2know",
-    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
-    "m": "Nuggets \u2014 Nuggets vs. 76ers",
-    "n": "Game had already started"
   }
 ]

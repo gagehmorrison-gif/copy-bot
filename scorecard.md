@@ -1,12 +1,12 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-14 11:04 UTC — following 37 wallets_
+_Last updated 2026-12-14 19:24 UTC — following 37 wallets_
 
 ## The big picture
-- **Finished copies:** 5  |  **Still open:** 4
-- **Record:** 1 wins, 4 losses
-- **Paper bankroll:** $919.26 (started at $1,000)
-- **Paper profit:** $-80.74 on $169.66 bet (**-47.6%**)
-- **Average price jump before we got in:** -5.0¢
+- **Finished copies:** 7  |  **Still open:** 4
+- **Record:** 1 wins, 6 losses
+- **Paper bankroll:** $917.91 (started at $1,000)
+- **Paper profit:** $-82.09 on $215.60 bet (**-38.1%**)
+- **Average price jump before we got in:** -3.9¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
 
@@ -15,6 +15,7 @@ _Last updated 2026-12-14 11:04 UTC — following 37 wallets_
 |---|---|---|
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | fortuneking | 1 | $-0.45 |
+| Moneyloverman | 2 | $-1.35 |
 | Wldntulike2know | 1 | $-23.58 |
 | silentvector10 | 1 | $-25.00 |
 | Parkan312 | 1 | $-34.82 |
@@ -22,6 +23,8 @@ _Last updated 2026-12-14 11:04 UTC — following 37 wallets_
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ❌ | Moneyloverman | Knicks — Knicks vs. Rockets | 0.43 | 0.42 | -0.53 |
+| ❌ | Moneyloverman | Wizards — Wizards vs. Celtics | 0.28 | 0.27 | -0.82 |
 | ❌ | fortuneking | KK Crvena Zvezda — KK Crvena Zvezda vs. Borac | 0.52 | 0.51 | -0.45 |
 | ❌ | Wldntulike2know | Spurs — Spurs vs. Celtics | 0.54 | 0.0 | -23.58 |
 | ❌ | Parkan312 | Under 2.5 — Martin Landaluce vs. Joel Schwaerzler: Total Sets O/U 2.5 | 0.14 | 0.04 | -34.82 |

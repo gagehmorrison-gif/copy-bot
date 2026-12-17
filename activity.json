@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-17 08:57",
+    "k": "skip",
+    "who": "QuentinChen",
+    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
+    "m": "Guangdong Southern Tigers \u2014 Guangdong Southern Tigers vs. Zhejiang Golden Bulls",
+    "n": "Market too small ($7,182 traded)"
+  },
+  {
+    "at": "2026-12-17 08:57",
+    "k": "skip",
+    "who": "Wldntulike2know",
+    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
+    "m": "Timberwolves \u2014 Lakers vs. Timberwolves",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-17 02:48",
     "k": "skip",
     "who": "QuentinChen",
@@ -1582,21 +1598,5 @@
     "w": "0xfb038b47ffa7d44836836c7923270bddd5671a23",
     "m": "Matei Todoran \u2014 M15 Antalya: Matei Todoran vs Nicola Rispoli",
     "n": "Market too small ($4,793 traded)"
-  },
-  {
-    "at": "2026-12-11 11:06",
-    "k": "copy",
-    "who": "Wldntulike2know",
-    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
-    "m": "Spurs \u2014 Spurs vs. Celtics",
-    "n": "They bet $479 at 0.55. We bet $23.58 at 0.54"
-  },
-  {
-    "at": "2026-12-11 11:06",
-    "k": "skip",
-    "who": "Wldntulike2know",
-    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
-    "m": "76ers \u2014 Pistons vs. 76ers",
-    "n": "Game had already started"
   }
 ]

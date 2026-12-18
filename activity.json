@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-18 08:46",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Yes \u2014 Payton Pritchard: Points O/U 14.5",
+    "n": "Market too small ($1,094 traded)"
+  },
+  {
+    "at": "2026-12-18 08:46",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Yes \u2014 Payton Pritchard: Assists O/U 3.5",
+    "n": "Market too small ($1,024 traded)"
+  },
+  {
     "at": "2026-12-17 23:29",
     "k": "skip",
     "who": "0xspaghetti",
@@ -1581,22 +1597,6 @@
     "who": "spx11",
     "w": "0xff36c717909a7bad60e74eed3418009ff481e757",
     "m": "Celtics \u2014 Spurs vs. Celtics",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-12 04:00",
-    "k": "skip",
-    "who": "Erick2307",
-    "w": "0x464f0d8262a0b30caeb2dae094453fd6e40301b7",
-    "m": "Leonardo Storck \u2014 Rio de Janeiro: Leonardo Storck vs Lorenzo Joaquin Rodriguez",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-12 04:00",
-    "k": "skip",
-    "who": "Erick2307",
-    "w": "0x464f0d8262a0b30caeb2dae094453fd6e40301b7",
-    "m": "Leonardo Storck \u2014 Rio de Janeiro: Leonardo Storck vs Lorenzo Joaquin Rodriguez",
     "n": "Game had already started"
   }
 ]

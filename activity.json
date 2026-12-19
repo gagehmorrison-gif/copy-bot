@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-19 14:29",
+    "k": "skip",
+    "who": "0xspaghetti",
+    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
+    "m": "No \u2014 Brentford FC vs. Newcastle United FC: Both Teams to Score",
+    "n": "Market too small ($10,171 traded)"
+  },
+  {
     "at": "2026-12-19 08:27",
     "k": "skip",
     "who": "Nomadxl",
@@ -1590,13 +1598,5 @@
     "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
     "m": "KK Crvena Zvezda \u2014 KK Crvena Zvezda vs. Borac",
     "n": "They sold, so we sold at 0.51 (-0.45)"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "copy",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "KK Crvena Zvezda \u2014 KK Crvena Zvezda vs. Borac",
-    "n": "They bet $500 at 0.57. We bet $23.58 at 0.52"
   }
 ]

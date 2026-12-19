@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-19 17:23",
+    "k": "skip",
+    "who": "0xspaghetti",
+    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
+    "m": "No \u2014 AC Milan vs. Como 1907: Both Teams to Score",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-19 17:23",
+    "k": "skip",
+    "who": "Do-Not-Redeem",
+    "w": "0xad89f899f1524533adfd1e6a07da692fcd92f6e1",
+    "m": "Over \u2014 Leeds United FC vs. Fulham FC: O/U 0.5",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-19 14:29",
     "k": "skip",
     "who": "0xspaghetti",
@@ -1582,21 +1598,5 @@
     "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
     "m": "Under \u2014 SK Artis Brno vs. FC Ban\u00edk Ostrava: O/U 7.5",
     "n": "Market too small ($7,181 traded)"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "Nuria Brancaccio \u2014 W50 Punta Cana: Nuria Brancaccio vs Yara Bartashevich",
-    "n": "Market too small ($6,354 traded)"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "sold",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "KK Crvena Zvezda \u2014 KK Crvena Zvezda vs. Borac",
-    "n": "They sold, so we sold at 0.51 (-0.45)"
   }
 ]

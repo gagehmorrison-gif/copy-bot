@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-12-19 02:30",
+    "k": "skip",
+    "who": "fortuneking",
+    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
+    "m": "Tasmania \u2014 National Cricket League, Women: Tasmania vs Victoria",
+    "n": "Market too small ($2,179 traded)"
+  },
+  {
+    "at": "2026-12-19 02:30",
+    "k": "skip",
+    "who": "ImFaster",
+    "w": "0xe9f5c75ee1ae1aae57bf8582e359913c795a3e7a",
+    "m": "Campbell Fighting Camels \u2014 Campbell Fighting Camels vs. East Carolina Pirates",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-19 02:30",
+    "k": "skip",
+    "who": "ImFaster",
+    "w": "0xe9f5c75ee1ae1aae57bf8582e359913c795a3e7a",
+    "m": "Drake Bulldogs \u2014 Spread: Davidson Wildcats (-4.5)",
+    "n": "Market too small ($2,727 traded)"
+  },
+  {
+    "at": "2026-12-19 02:30",
+    "k": "skip",
+    "who": "ImFaster",
+    "w": "0xe9f5c75ee1ae1aae57bf8582e359913c795a3e7a",
+    "m": "Lakers \u2014 Lakers vs. Timberwolves",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-19 02:30",
+    "k": "skip",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Clippers \u2014 Clippers vs. Heat",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-18 23:27",
     "k": "skip",
     "who": "fortuneking",
@@ -1558,45 +1598,5 @@
     "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
     "m": "Yes \u2014 Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion?",
     "n": "They bet $801 at 0.11. We bet $23.58 at 0.12"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "skip",
-    "who": "AmphibiousCaldwellPope",
-    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
-    "m": "Pacers \u2014 Pistons vs. Pacers",
-    "n": "Market too small ($4,967 traded)"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "skip",
-    "who": "AmphibiousCaldwellPope",
-    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
-    "m": "Yes \u2014 Will Sport Lisboa e Benfica win on 2026-12-10?",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "skip",
-    "who": "arman1969",
-    "w": "0xeda67a7fbbc9153b1163cce738eea503ec9c84c5",
-    "m": "Under \u2014 FK \u017deleziarne Podbrezov\u00e1 vs. M\u0160K \u017dilina: O/U 6.5",
-    "n": "Market too small ($5,469 traded)"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "skip",
-    "who": "arman1969",
-    "w": "0xeda67a7fbbc9153b1163cce738eea503ec9c84c5",
-    "m": "Martin Landaluce \u2014 Next Gen ATP Finals, Final Stage: Martin Landaluce vs Rei Sakamoto",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "skip",
-    "who": "0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973",
-    "w": "0x465ace6ef4d7e4c09bdb0fad52ef7016286ec619",
-    "m": "OKK Beograd \u2014 Kk Cacak 94 vs. OKK Beograd",
-    "n": "Game had already started"
   }
 ]

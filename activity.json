@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-19 19:52",
+    "k": "won",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Yes \u2014 Will RB Leipzig win on 2026-12-19?",
+    "n": "Game over: +18.78"
+  },
+  {
     "at": "2026-12-19 17:23",
     "k": "skip",
     "who": "0xspaghetti",
@@ -1566,14 +1574,6 @@
     "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
     "m": "No \u2014 Will Bulls win?",
     "n": "Market too small ($6,820 traded)"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "Under \u2014 SK Artis Brno vs. FC Ban\u00edk Ostrava: O/U 7.5",
-    "n": "Market too small ($7,181 traded)"
   },
   {
     "at": "2026-12-12 19:42",

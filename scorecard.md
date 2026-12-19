@@ -1,11 +1,11 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-19 19:42 UTC — following 36 wallets_
+_Last updated 2026-12-19 19:52 UTC — following 36 wallets_
 
 ## The big picture
-- **Finished copies:** 7  |  **Still open:** 5
-- **Record:** 1 wins, 6 losses
-- **Paper bankroll:** $917.91 (started at $1,000)
-- **Paper profit:** $-82.09 on $215.60 bet (**-38.1%**)
+- **Finished copies:** 8  |  **Still open:** 4
+- **Record:** 2 wins, 6 losses
+- **Paper bankroll:** $936.69 (started at $1,000)
+- **Paper profit:** $-63.31 on $238.55 bet (**-26.5%**)
 - **Average price jump before we got in:** -3.6¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
@@ -13,6 +13,7 @@ _Last updated 2026-12-19 19:42 UTC — following 36 wallets_
 ## How each wallet is doing for you
 | Wallet | Finished copies | Profit |
 |---|---|---|
+| AmphibiousCaldwellPope | 1 | $18.78 |
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | fortuneking | 1 | $-0.45 |
 | Moneyloverman | 2 | $-1.35 |
@@ -23,6 +24,7 @@ _Last updated 2026-12-19 19:42 UTC — following 36 wallets_
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ✅ | AmphibiousCaldwellPope | Yes — Will RB Leipzig win on 2026-12-19? | 0.55 | 1.0 | 18.78 |
 | ❌ | Moneyloverman | Knicks — Knicks vs. Rockets | 0.43 | 0.42 | -0.53 |
 | ❌ | Moneyloverman | Wizards — Wizards vs. Celtics | 0.28 | 0.27 | -0.82 |
 | ❌ | fortuneking | KK Crvena Zvezda — KK Crvena Zvezda vs. Borac | 0.52 | 0.51 | -0.45 |
@@ -38,7 +40,6 @@ _Last updated 2026-12-19 19:42 UTC — following 36 wallets_
 | piratesfan1313 | Yes — Will Manchester City win the 2026-27 UEFA Champions League Championship? | 0.052 | 0.063 |
 | 0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973 | Partizan — Partizan vs. Spartak Subotica | 0.69 | 0.52 |
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
-| AmphibiousCaldwellPope | Yes — Will RB Leipzig win on 2026-12-19? | 0.55 | 0.55 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

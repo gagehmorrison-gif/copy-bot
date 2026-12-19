@@ -1,5 +1,29 @@
 [
   {
+    "at": "2026-12-19 08:27",
+    "k": "skip",
+    "who": "Nomadxl",
+    "w": "0x6b79d34cc35654a03253d611abbbaaf5f24ab1be",
+    "m": "Yes \u2014 Will Auckland FC win on 2026-12-18?",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-19 08:27",
+    "k": "skip",
+    "who": "Nomadxl",
+    "w": "0x6b79d34cc35654a03253d611abbbaaf5f24ab1be",
+    "m": "Yes \u2014 Will Auckland FC win on 2026-12-18?",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-19 08:27",
+    "k": "copy",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Yes \u2014 Will RB Leipzig win on 2026-12-19?",
+    "n": "They bet $1,000 at 0.55. We bet $22.95 at 0.55"
+  },
+  {
     "at": "2026-12-19 02:30",
     "k": "skip",
     "who": "fortuneking",
@@ -1574,29 +1598,5 @@
     "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
     "m": "KK Crvena Zvezda \u2014 KK Crvena Zvezda vs. Borac",
     "n": "They bet $500 at 0.57. We bet $23.58 at 0.52"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "skip",
-    "who": "Nomadxl",
-    "w": "0x6b79d34cc35654a03253d611abbbaaf5f24ab1be",
-    "m": "Yes \u2014 Will Melbourne Victory FC win on 2026-12-12?",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "skip",
-    "who": "Nomadxl",
-    "w": "0x6b79d34cc35654a03253d611abbbaaf5f24ab1be",
-    "m": "Yes \u2014 Will Sydney FC win on 2026-12-11?",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-12 19:42",
-    "k": "copy",
-    "who": "AmphibiousCaldwellPope",
-    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
-    "m": "Yes \u2014 Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion?",
-    "n": "They bet $801 at 0.11. We bet $23.58 at 0.12"
   }
 ]

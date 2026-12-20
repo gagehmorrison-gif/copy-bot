@@ -1,5 +1,37 @@
 [
   {
+    "at": "2026-12-20 19:39",
+    "k": "skip",
+    "who": "0xspaghetti",
+    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
+    "m": "Yes \u2014 Genoa CFC vs. Udinese Calcio: Both Teams to Score",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-20 19:39",
+    "k": "skip",
+    "who": "0xspaghetti",
+    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
+    "m": "No \u2014 Arsenal FC vs. Manchester United FC: Both Teams to Score",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-20 19:38",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Yes \u2014 Will TSG 1899 Hoffenheim win on 2026-12-20?",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-20 19:38",
+    "k": "copy",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Bucks \u2014 Warriors vs. Bucks",
+    "n": "They bet $10,869 at 0.39. We bet $46.83 at 0.41"
+  },
+  {
     "at": "2026-12-20 15:46",
     "k": "skip",
     "who": "0xspaghetti",
@@ -1566,37 +1598,5 @@
     "w": "0xfb038b47ffa7d44836836c7923270bddd5671a23",
     "m": "Victoria Rodriguez \u2014 W15 Lima: Aya El Aouni vs Victoria Rodriguez",
     "n": "Market too small ($18,283 traded)"
-  },
-  {
-    "at": "2026-12-13 23:54",
-    "k": "skip",
-    "who": "NoAddress",
-    "w": "0xfb038b47ffa7d44836836c7923270bddd5671a23",
-    "m": "Karl Kazuma Lee \u2014 M15 Singapore: Karl Kazuma Lee vs Nikola Keremedchiev",
-    "n": "Market too small ($5,556 traded)"
-  },
-  {
-    "at": "2026-12-13 08:07",
-    "k": "skip",
-    "who": "sts22",
-    "w": "0x6b123a3056bdfa9a6ab33f884e735deeb18ed642",
-    "m": "Brandon Moreno \u2014 UFC 335: Brandon Moreno vs. Charles Johnson (Flyweight, Main Card)",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-13 08:07",
-    "k": "skip",
-    "who": "sts22",
-    "w": "0x6b123a3056bdfa9a6ab33f884e735deeb18ed642",
-    "m": "King Green \u2014 UFC 335: King Green vs. Jared Gordon (Catch Weight, Main Card)",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-13 08:07",
-    "k": "skip",
-    "who": "sts22",
-    "w": "0x6b123a3056bdfa9a6ab33f884e735deeb18ed642",
-    "m": "King Green \u2014 UFC 335: King Green vs. Jared Gordon (Catch Weight, Main Card)",
-    "n": "Game had already started"
   }
 ]

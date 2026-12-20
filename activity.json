@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-20 23:43",
+    "k": "sold",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Bucks \u2014 Warriors vs. Bucks",
+    "n": "They sold, so we sold at 0.31 (-11.42)"
+  },
+  {
+    "at": "2026-12-20 23:43",
+    "k": "copy",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Warriors \u2014 Warriors vs. Bucks",
+    "n": "They bet $19,392 at 0.68. We bet $46.83 at 0.69"
+  },
+  {
     "at": "2026-12-20 21:44",
     "k": "skip",
     "who": "0xspaghetti",
@@ -1582,21 +1598,5 @@
     "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
     "m": "Yes \u2014 Exact Score: FK Jablonec 0 - 0 Bohemians Praha 1905?",
     "n": "Market too small ($4,024 traded)"
-  },
-  {
-    "at": "2026-12-13 23:54",
-    "k": "skip",
-    "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
-    "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
-    "m": "No \u2014 Will FK Jablonec win on 2026-12-13?",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-13 23:54",
-    "k": "skip",
-    "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
-    "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
-    "m": "Yes \u2014 Will FK Jablonec vs. Bohemians Praha 1905 end in a draw?",
-    "n": "Game had already started"
   }
 ]

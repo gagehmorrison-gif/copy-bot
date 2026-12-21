@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-21 11:15",
+    "k": "skip",
+    "who": "QuentinChen",
+    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
+    "m": "Zhejiang Golden Bulls \u2014 Zhejiang Golden Bulls vs. Shanxi Loongs",
+    "n": "Market too small ($21,703 traded)"
+  },
+  {
+    "at": "2026-12-21 11:15",
+    "k": "skip",
+    "who": "QuentinChen",
+    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
+    "m": "Zhejiang Golden Bulls \u2014 Zhejiang Golden Bulls vs. Shanxi Loongs",
+    "n": "Market too small ($21,703 traded)"
+  },
+  {
     "at": "2026-12-21 07:24",
     "k": "skip",
     "who": "QuentinChen",
@@ -1582,21 +1598,5 @@
     "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
     "m": "Spurs \u2014 Clippers vs. Spurs",
     "n": "Price moved: they paid 0.72, now 0.79"
-  },
-  {
-    "at": "2026-12-13 23:54",
-    "k": "skip",
-    "who": "Moneyloverman",
-    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
-    "m": "Spurs \u2014 Clippers vs. Spurs",
-    "n": "Price moved: they paid 0.71, now 0.79"
-  },
-  {
-    "at": "2026-12-13 23:54",
-    "k": "skip",
-    "who": "MrClaude11",
-    "w": "0x820a0e91fdf03907ff7d05d0145f9d326f16ca12",
-    "m": "49ers \u2014 Spread: 49ers (-3.5)",
-    "n": "Game had already started"
   }
 ]

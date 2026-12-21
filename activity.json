@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-21 04:03",
+    "k": "won",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Warriors \u2014 Warriors vs. Bucks",
+    "n": "Game over: +21.04"
+  },
+  {
     "at": "2026-12-21 01:52",
     "k": "skip",
     "who": "ebglyss",
@@ -1589,14 +1597,6 @@
     "who": "MrClaude11",
     "w": "0x820a0e91fdf03907ff7d05d0145f9d326f16ca12",
     "m": "Chiefs \u2014 Chiefs vs. Bengals",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-13 23:54",
-    "k": "skip",
-    "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
-    "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
-    "m": "Yes \u2014 Will FK Jablonec vs. Bohemians Praha 1905 end in a draw?",
     "n": "Game had already started"
   }
 ]

@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-21 01:52",
+    "k": "skip",
+    "who": "ebglyss",
+    "w": "0x670d76669e567a24a9876f92310436d029020825",
+    "m": "Lions \u2014 Lions vs. Vikings",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-20 23:43",
     "k": "sold",
     "who": "Moneyloverman",
@@ -1590,13 +1598,5 @@
     "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
     "m": "Yes \u2014 Will FK Jablonec vs. Bohemians Praha 1905 end in a draw?",
     "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-13 23:54",
-    "k": "skip",
-    "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
-    "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
-    "m": "Yes \u2014 Exact Score: FK Jablonec 0 - 0 Bohemians Praha 1905?",
-    "n": "Market too small ($4,024 traded)"
   }
 ]

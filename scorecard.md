@@ -1,12 +1,12 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-22 07:28 UTC — following 35 wallets_
+_Last updated 2026-12-22 11:17 UTC — following 35 wallets_
 
 ## The big picture
-- **Finished copies:** 10  |  **Still open:** 4
+- **Finished copies:** 10  |  **Still open:** 5
 - **Record:** 3 wins, 7 losses
 - **Paper bankroll:** $946.31 (started at $1,000)
 - **Paper profit:** $-53.69 on $332.21 bet (**-16.2%**)
-- **Average price jump before we got in:** -2.8¢
+- **Average price jump before we got in:** -2.6¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
 
@@ -42,6 +42,7 @@ _Last updated 2026-12-22 07:28 UTC — following 35 wallets_
 | piratesfan1313 | Yes — Will Manchester City win the 2026-27 UEFA Champions League Championship? | 0.052 | 0.063 |
 | 0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973 | Partizan — Partizan vs. Spartak Subotica | 0.69 | 0.52 |
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
+| AmphibiousCaldwellPope | Mavericks — Mavericks vs. Warriors | 0.41 | 0.42 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

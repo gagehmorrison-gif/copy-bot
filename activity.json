@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-22 04:24",
+    "k": "skip",
+    "who": "ebglyss",
+    "w": "0x670d76669e567a24a9876f92310436d029020825",
+    "m": "Patriots \u2014 Patriots vs. Chiefs",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-22 04:24",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Timberwolves \u2014 Timberwolves vs. Bucks",
+    "n": "Market too small ($2,408 traded)"
+  },
+  {
     "at": "2026-12-22 00:38",
     "k": "skip",
     "who": "QuentinChen",
@@ -1581,22 +1597,6 @@
     "who": "ebglyss",
     "w": "0x670d76669e567a24a9876f92310436d029020825",
     "m": "Bills \u2014 Bills vs. Packers",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-15 06:58",
-    "k": "skip",
-    "who": "ebglyss",
-    "w": "0x670d76669e567a24a9876f92310436d029020825",
-    "m": "Bills \u2014 Spread: Bills (-2.5)",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-15 06:58",
-    "k": "skip",
-    "who": "ebglyss",
-    "w": "0x670d76669e567a24a9876f92310436d029020825",
-    "m": "Giants \u2014 Giants vs. Seahawks",
     "n": "Game had already started"
   }
 ]

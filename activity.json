@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-22 00:38",
+    "k": "skip",
+    "who": "QuentinChen",
+    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
+    "m": "Knicks \u2014 Spread: Cavaliers (-3.5)",
+    "n": "Market too small ($7,002 traded)"
+  },
+  {
+    "at": "2026-12-22 00:38",
+    "k": "skip",
+    "who": "QuentinChen",
+    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
+    "m": "Knicks \u2014 Spread: Cavaliers (-1.5)",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-22 00:00",
     "k": "skip",
     "who": "0xspaghetti",
@@ -1581,22 +1597,6 @@
     "who": "ebglyss",
     "w": "0x670d76669e567a24a9876f92310436d029020825",
     "m": "Giants \u2014 Giants vs. Seahawks",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-15 06:58",
-    "k": "skip",
-    "who": "ebglyss",
-    "w": "0x670d76669e567a24a9876f92310436d029020825",
-    "m": "Rams \u2014 Rams vs. 49ers",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-15 06:58",
-    "k": "skip",
-    "who": "ebglyss",
-    "w": "0x670d76669e567a24a9876f92310436d029020825",
-    "m": "Broncos \u2014 Broncos vs. Jets",
     "n": "Game had already started"
   }
 ]

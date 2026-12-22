@@ -1,5 +1,29 @@
 [
   {
+    "at": "2026-12-22 23:11",
+    "k": "skip",
+    "who": "0xspaghetti",
+    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
+    "m": "No \u2014 Inter Milano vs. Lazio Rome: Both Teams to Score",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-22 23:11",
+    "k": "copy",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Warriors \u2014 Warriors vs. Clippers",
+    "n": "They bet $1,253 at 0.58. We bet $47.32 at 0.58"
+  },
+  {
+    "at": "2026-12-22 23:11",
+    "k": "skip",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Mavericks \u2014 Mavericks vs. Warriors",
+    "n": "Price moved: they paid 0.47, now 0.58"
+  },
+  {
     "at": "2026-12-22 11:17",
     "k": "skip",
     "who": "AmphibiousCaldwellPope",
@@ -1574,29 +1598,5 @@
     "w": "0x465ace6ef4d7e4c09bdb0fad52ef7016286ec619",
     "m": "Yes \u2014 Will Port Vale FC vs. Rotherham United FC end in a draw?",
     "n": "Market too small ($3,739 traded)"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "Parkan312",
-    "w": "0xe8ca3f758c93f44f3ec210542ab78afb7c0bcccb",
-    "m": "Namibia \u2014 ICC Cricket World Cup Qualifiers Playoff: Nepal vs Namibia",
-    "n": "Market too small ($1,380 traded)"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "Parkan312",
-    "w": "0xe8ca3f758c93f44f3ec210542ab78afb7c0bcccb",
-    "m": "Over \u2014 LD Alajuelense vs. CS Cartagin\u00e9s: O/U 3.5",
-    "n": "Market too small ($6,288 traded)"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "zhiber",
-    "w": "0x82307f44c9405e73dc1cff466073dcc505535121",
-    "m": "Al Ettifaq Saudi Club \u2014 Spread: Al Ahli Saudi Club (-1.5)",
-    "n": "Game had already started"
   }
 ]

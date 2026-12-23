@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-23 17:47",
+    "k": "skip",
+    "who": "QuentinChen",
+    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
+    "m": "Nanjing Monkey King \u2014 Nanjing Monkey King vs. Shanxi Loongs",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-23 17:47",
+    "k": "copy",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Thunder \u2014 Thunder vs. Pelicans",
+    "n": "They bet $17,690 at 0.50. We bet $50.58 at 0.55"
+  },
+  {
     "at": "2026-12-23 10:56",
     "k": "skip",
     "who": "QuentinChen",
@@ -1582,21 +1598,5 @@
     "w": "0x332a020cfab56b019b470ca47b63fda745d6c9a2",
     "m": "Tomas Talajka \u2014 UTR: Tomas Talajka vs. Nikolas Paulovic",
     "n": "Market too small ($7,211 traded)"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "0x332a020cfAB56b019B470cA47B63fDA745D6c9a2-1724751213873",
-    "w": "0x332a020cfab56b019b470ca47b63fda745d6c9a2",
-    "m": "Tomas Talajka \u2014 UTR: Tomas Talajka vs. Nikolas Paulovic",
-    "n": "Market too small ($7,211 traded)"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "Jia-Jing Lu \u2014 W50 Tauranga: Jia-Jing Lu vs Remika Ohashi",
-    "n": "Market too small ($7,214 traded)"
   }
 ]

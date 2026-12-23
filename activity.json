@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-23 01:12",
+    "k": "skip",
+    "who": "mjb.",
+    "w": "0x76697d10520591cc163e194d533a5cd4a960f58c",
+    "m": "Raptors \u2014 Raptors vs. Wizards",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-22 23:11",
     "k": "skip",
     "who": "0xspaghetti",
@@ -1590,13 +1598,5 @@
     "w": "0xfb038b47ffa7d44836836c7923270bddd5671a23",
     "m": "Beatriz Nahmias Melo Rodrigues \u2014 W15 Mogi das Cruzes: Beatriz Nahmias Melo Rodrigues vs Mariana Isabel Higuita Barraza",
     "n": "Market too small ($11,217 traded)"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973",
-    "w": "0x465ace6ef4d7e4c09bdb0fad52ef7016286ec619",
-    "m": "Yes \u2014 Will Port Vale FC vs. Rotherham United FC end in a draw?",
-    "n": "Market too small ($3,739 traded)"
   }
 ]

@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-23 07:22",
+    "k": "won",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Mavericks \u2014 Mavericks vs. Warriors",
+    "n": "Game over: +65.35"
+  },
+  {
+    "at": "2026-12-23 07:22",
+    "k": "skip",
+    "who": "0x7Ed1F96298eCd4594555E13638F421B938f2e494-1779263303395",
+    "w": "0x7ed1f96298ecd4594555e13638f421b938f2e494",
+    "m": "Hiiro Sakamoto \u2014 UTR: Kotaro Mochizuki vs. Hiiro Sakamoto",
+    "n": "Market too small ($3,976 traded)"
+  },
+  {
     "at": "2026-12-23 03:41",
     "k": "skip",
     "who": "QuentinChen",
@@ -1582,21 +1598,5 @@
     "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
     "m": "Sergio Luis Hernandez \u2014 Set 2 Winner: Matteo Covato vs Sergio Luis Hernandez",
     "n": "Market too small ($2,805 traded)"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "West Indies Women \u2014 Pakistan Women Tour of West Indies ODIs: West Indies Women vs Pakistan Women",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "Erick2307",
-    "w": "0x464f0d8262a0b30caeb2dae094453fd6e40301b7",
-    "m": "Adhithya Ganesan \u2014 La Paz 2: Santiago Lora vs Adhithya Ganesan",
-    "n": "Game had already started"
   }
 ]

@@ -1,11 +1,11 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-23 03:55 UTC — following 31 wallets_
+_Last updated 2026-12-23 07:22 UTC — following 31 wallets_
 
 ## The big picture
-- **Finished copies:** 10  |  **Still open:** 6
-- **Record:** 3 wins, 7 losses
-- **Paper bankroll:** $946.31 (started at $1,000)
-- **Paper profit:** $-53.69 on $332.21 bet (**-16.2%**)
+- **Finished copies:** 11  |  **Still open:** 5
+- **Record:** 4 wins, 7 losses
+- **Paper bankroll:** $1,011.66 (started at $1,000)
+- **Paper profit:** $11.66 on $379.53 bet (**+3.1%**)
 - **Average price jump before we got in:** -2.4¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
@@ -13,7 +13,7 @@ _Last updated 2026-12-23 03:55 UTC — following 31 wallets_
 ## How each wallet is doing for you
 | Wallet | Finished copies | Profit |
 |---|---|---|
-| AmphibiousCaldwellPope | 1 | $18.78 |
+| AmphibiousCaldwellPope | 2 | $84.13 |
 | Moneyloverman | 4 | $8.27 |
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | fortuneking | 1 | $-0.45 |
@@ -24,6 +24,7 @@ _Last updated 2026-12-23 03:55 UTC — following 31 wallets_
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ✅ | AmphibiousCaldwellPope | Mavericks — Mavericks vs. Warriors | 0.42 | 1.0 | 65.35 |
 | ✅ | Moneyloverman | Warriors — Warriors vs. Bucks | 0.69 | 1.0 | 21.04 |
 | ❌ | Moneyloverman | Bucks — Warriors vs. Bucks | 0.41 | 0.31 | -11.42 |
 | ✅ | AmphibiousCaldwellPope | Yes — Will RB Leipzig win on 2026-12-19? | 0.55 | 1.0 | 18.78 |
@@ -42,7 +43,6 @@ _Last updated 2026-12-23 03:55 UTC — following 31 wallets_
 | piratesfan1313 | Yes — Will Manchester City win the 2026-27 UEFA Champions League Championship? | 0.052 | 0.063 |
 | 0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973 | Partizan — Partizan vs. Spartak Subotica | 0.69 | 0.52 |
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
-| AmphibiousCaldwellPope | Mavericks — Mavericks vs. Warriors | 0.41 | 0.42 |
 | AmphibiousCaldwellPope | Warriors — Warriors vs. Clippers | 0.579 | 0.58 |
 
 ## Wallets being followed

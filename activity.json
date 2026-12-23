@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-23 10:56",
+    "k": "skip",
+    "who": "QuentinChen",
+    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
+    "m": "Xinjiang Flying Tigers \u2014 Xinjiang Flying Tigers vs. Guangdong Southern Tigers",
+    "n": "Market too small ($12,032 traded)"
+  },
+  {
     "at": "2026-12-23 07:22",
     "k": "won",
     "who": "AmphibiousCaldwellPope",
@@ -1590,13 +1598,5 @@
     "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
     "m": "Jia-Jing Lu \u2014 W50 Tauranga: Jia-Jing Lu vs Remika Ohashi",
     "n": "Market too small ($7,214 traded)"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "Sergio Luis Hernandez \u2014 Set 2 Winner: Matteo Covato vs Sergio Luis Hernandez",
-    "n": "Market too small ($2,805 traded)"
   }
 ]

@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-23 22:17",
+    "k": "sold",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Thunder \u2014 Thunder vs. Pelicans",
+    "n": "They sold, so we sold at 0.56 (+0.92)"
+  },
+  {
     "at": "2026-12-23 17:47",
     "k": "skip",
     "who": "QuentinChen",
@@ -1590,13 +1598,5 @@
     "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
     "m": "Yes \u2014 Will Palermo FC win on 2026-12-15?",
     "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 03:56",
-    "k": "skip",
-    "who": "0x332a020cfAB56b019B470cA47B63fDA745D6c9a2-1724751213873",
-    "w": "0x332a020cfab56b019b470ca47b63fda745d6c9a2",
-    "m": "Tomas Talajka \u2014 UTR: Tomas Talajka vs. Nikolas Paulovic",
-    "n": "Market too small ($7,211 traded)"
   }
 ]

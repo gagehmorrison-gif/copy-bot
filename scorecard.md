@@ -1,11 +1,11 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-23 17:47 UTC — following 31 wallets_
+_Last updated 2026-12-23 22:17 UTC — following 31 wallets_
 
 ## The big picture
-- **Finished copies:** 11  |  **Still open:** 6
-- **Record:** 4 wins, 7 losses
-- **Paper bankroll:** $1,011.66 (started at $1,000)
-- **Paper profit:** $11.66 on $379.53 bet (**+3.1%**)
+- **Finished copies:** 12  |  **Still open:** 5
+- **Record:** 5 wins, 7 losses
+- **Paper bankroll:** $1,012.58 (started at $1,000)
+- **Paper profit:** $12.58 on $430.11 bet (**+2.9%**)
 - **Average price jump before we got in:** -2.0¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
@@ -14,7 +14,7 @@ _Last updated 2026-12-23 17:47 UTC — following 31 wallets_
 | Wallet | Finished copies | Profit |
 |---|---|---|
 | AmphibiousCaldwellPope | 2 | $84.13 |
-| Moneyloverman | 4 | $8.27 |
+| Moneyloverman | 5 | $9.19 |
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | fortuneking | 1 | $-0.45 |
 | Wldntulike2know | 1 | $-23.58 |
@@ -24,6 +24,7 @@ _Last updated 2026-12-23 17:47 UTC — following 31 wallets_
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ✅ | Moneyloverman | Thunder — Thunder vs. Pelicans | 0.55 | 0.56 | 0.92 |
 | ✅ | AmphibiousCaldwellPope | Mavericks — Mavericks vs. Warriors | 0.42 | 1.0 | 65.35 |
 | ✅ | Moneyloverman | Warriors — Warriors vs. Bucks | 0.69 | 1.0 | 21.04 |
 | ❌ | Moneyloverman | Bucks — Warriors vs. Bucks | 0.41 | 0.31 | -11.42 |
@@ -44,7 +45,6 @@ _Last updated 2026-12-23 17:47 UTC — following 31 wallets_
 | 0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973 | Partizan — Partizan vs. Spartak Subotica | 0.69 | 0.52 |
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
 | AmphibiousCaldwellPope | Warriors — Warriors vs. Clippers | 0.579 | 0.58 |
-| Moneyloverman | Thunder — Thunder vs. Pelicans | 0.5 | 0.55 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

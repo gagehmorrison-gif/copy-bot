@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-24 09:30",
+    "k": "lost",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Warriors \u2014 Warriors vs. Clippers",
+    "n": "Game over: -47.32"
+  },
+  {
+    "at": "2026-12-24 09:30",
+    "k": "skip",
+    "who": "Wldntulike2know",
+    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
+    "m": "Bills \u2014 Bills vs. Broncos",
+    "n": "Market too small ($16,183 traded)"
+  },
+  {
     "at": "2026-12-24 03:04",
     "k": "skip",
     "who": "0xdimasdep",
@@ -1581,22 +1597,6 @@
     "who": "arman1969",
     "w": "0xeda67a7fbbc9153b1163cce738eea503ec9c84c5",
     "m": "Ustiniya Lekomtseva \u2014 W15 Antalya: Ustiniya Lekomtseva vs Ilay Yoruk",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 15:26",
-    "k": "skip",
-    "who": "arman1969",
-    "w": "0xeda67a7fbbc9153b1163cce738eea503ec9c84c5",
-    "m": "Simone Macchione \u2014 M15 Antalya: Oleg Kolninov vs Simone Macchione",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 15:26",
-    "k": "skip",
-    "who": "arman1969",
-    "w": "0xeda67a7fbbc9153b1163cce738eea503ec9c84c5",
-    "m": "Simone Macchione \u2014 M15 Antalya: Oleg Kolninov vs Simone Macchione",
     "n": "Game had already started"
   }
 ]

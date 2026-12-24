@@ -1,11 +1,11 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-24 03:04 UTC — following 30 wallets_
+_Last updated 2026-12-24 09:30 UTC — following 30 wallets_
 
 ## The big picture
-- **Finished copies:** 12  |  **Still open:** 5
-- **Record:** 5 wins, 7 losses
-- **Paper bankroll:** $1,012.58 (started at $1,000)
-- **Paper profit:** $12.58 on $430.11 bet (**+2.9%**)
+- **Finished copies:** 13  |  **Still open:** 4
+- **Record:** 5 wins, 8 losses
+- **Paper bankroll:** $965.26 (started at $1,000)
+- **Paper profit:** $-34.74 on $477.43 bet (**-7.3%**)
 - **Average price jump before we got in:** -2.0¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
@@ -13,7 +13,7 @@ _Last updated 2026-12-24 03:04 UTC — following 30 wallets_
 ## How each wallet is doing for you
 | Wallet | Finished copies | Profit |
 |---|---|---|
-| AmphibiousCaldwellPope | 2 | $84.13 |
+| AmphibiousCaldwellPope | 3 | $36.81 |
 | Moneyloverman | 5 | $9.19 |
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | fortuneking | 1 | $-0.45 |
@@ -25,6 +25,7 @@ _Last updated 2026-12-24 03:04 UTC — following 30 wallets_
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
 | ✅ | Moneyloverman | Thunder — Thunder vs. Pelicans | 0.55 | 0.56 | 0.92 |
+| ❌ | AmphibiousCaldwellPope | Warriors — Warriors vs. Clippers | 0.58 | 0.0 | -47.32 |
 | ✅ | AmphibiousCaldwellPope | Mavericks — Mavericks vs. Warriors | 0.42 | 1.0 | 65.35 |
 | ✅ | Moneyloverman | Warriors — Warriors vs. Bucks | 0.69 | 1.0 | 21.04 |
 | ❌ | Moneyloverman | Bucks — Warriors vs. Bucks | 0.41 | 0.31 | -11.42 |
@@ -44,7 +45,6 @@ _Last updated 2026-12-24 03:04 UTC — following 30 wallets_
 | piratesfan1313 | Yes — Will Manchester City win the 2026-27 UEFA Champions League Championship? | 0.052 | 0.063 |
 | 0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973 | Partizan — Partizan vs. Spartak Subotica | 0.69 | 0.52 |
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
-| AmphibiousCaldwellPope | Warriors — Warriors vs. Clippers | 0.579 | 0.58 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

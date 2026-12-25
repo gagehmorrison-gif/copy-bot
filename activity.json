@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-25 01:50",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Grizzlies \u2014 Grizzlies vs. Clippers",
+    "n": "Market too small ($1,970 traded)"
+  },
+  {
     "at": "2026-12-24 21:40",
     "k": "skip",
     "who": "Wldntulike2know",
@@ -1582,14 +1590,6 @@
     "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
     "m": "Bills \u2014 Bears vs. Bills",
     "n": "Market too small ($16,622 traded)"
-  },
-  {
-    "at": "2026-12-16 15:26",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "India \u2014 Sri Lanka Tour of India ODIs: India vs Sri Lanka",
-    "n": "Game had already started"
   },
   {
     "at": "2026-12-16 15:26",

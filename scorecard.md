@@ -1,5 +1,5 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-26 07:07 UTC — following 31 wallets_
+_Last updated 2026-12-26 14:29 UTC — following 31 wallets_
 
 ## The big picture
 - **Finished copies:** 13  |  **Still open:** 4
@@ -49,11 +49,11 @@ _Last updated 2026-12-26 07:07 UTC — following 31 wallets_
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |
 |---|---|---|---|---|---|---|---|
-| A | sanls6 | 35.83 | $12,318 | 80.0c | 694 | 22% | 83% |
+| A | sanls6 | 35.85 | $12,318 | 80.0c | 693 | 22% | 83% |
 | A | Stavenson | 31.62 | $268,128 | 10.7c | 978 | 91% | 100% |
-| A | zhiber | 30.41 | $77,560 | 52.8c | 999 | 51% | 89% |
-| A | Gucky-45 | 28.81 | $79,465 | 10.8c | 373 | 32% | 67% |
-| A | Oliveira39 | 28.71 | $94,736 | 60.5c | 998 | 52% | 88% |
+| A | zhiber | 30.18 | $76,806 | 50.3c | 999 | 51% | 89% |
+| A | Gucky-45 | 29.07 | $81,640 | 11.1c | 374 | 32% | 67% |
+| A | Oliveira39 | 28.8 | $96,451 | 61.4c | 998 | 52% | 88% |
 | A | 0xd485Cb3aFE838F3DdfdAC69fc14d3b7109E6E57 | 27.9 | $152,400 | 9.8c | 904 | 96% | 100% |
 | A | roberto73 | 25.43 | $125,358 | 31.7c | 998 | 67% | 100% |
 | A | Parkan312 | 23.14 | $29,909 | 14.1c | 841 | 77% | 83% |
@@ -63,20 +63,20 @@ _Last updated 2026-12-26 07:07 UTC — following 31 wallets_
 | A | Do-Not-Redeem | 10.48 | $146,353 | 7.9c | 485 | 74% | 82% |
 | A | milkthedip | 9.73 | $11,503 | 4.0c | 203 | 39% | 60% |
 | A | doksaodk | 8.9 | $42,302 | 5.8c | 987 | 49% | 86% |
-| A | TypeShi | 8.78 | $15,429 | 15.2c | 221 | 74% | 75% |
 | A | Moneyloverman | 7.48 | $336,175 | 3.6c | 348 | 70% | 89% |
-| A | AmphibiousCaldwellPope | 6.36 | $45,227 | 5.8c | 985 | 67% | 80% |
+| A | AmphibiousCaldwellPope | 6.36 | $45,527 | 5.8c | 985 | 67% | 80% |
 | A | arman1969 | 6.28 | $153,752 | 22.4c | 641 | 56% | 90% |
 | A | piratesfan1313 | 5.88 | $316,570 | 17.0c | 528 | 48% | 76% |
 | A | 0x0x0x0x0x0x0x0x0x0x | 5.49 | $15,682 | 4.1c | 1000 | 75% | 83% |
+| A | WhatTheHelly | 4.46 | $13,190 | 10.2c | 794 | 22% | 69% |
 | B | Erick2307 | 4.44 | $57,258 | 4.4c | 730 | 52% | 100% |
-| B | WhatTheHelly | 4.41 | $13,150 | 10.1c | 795 | 22% | 69% |
 | B | spx11 | 4.19 | $95,263 | 7.1c | 212 | 61% | 73% |
 | B | Nomadxl | 3.96 | $54,941 | 11.8c | 726 | 52% | 100% |
 | B | 0x332a020cfAB56b019B470cA47B63fDA745D6c9a2-1724751213873 | 3.94 | $125,259 | 22.9c | 562 | 38% | 64% |
 | B | fortuneking | 3.54 | $60,276 | 7.3c | 865 | 64% | 67% |
-| B | ebglyss | 3.44 | $28,814 | 14.2c | 331 | 48% | 68% |
-| B | Wldntulike2know | 3.34 | $95,316 | 5.6c | 968 | 54% | 69% |
+| B | ebglyss | 3.48 | $29,643 | 14.5c | 332 | 48% | 68% |
+| B | oliman2 | 3.3 | $23,207 | 8.3c | 389 | 54% | 100% |
+| B | Wldntulike2know | 3.13 | $98,465 | 5.7c | 968 | 53% | 69% |
 | B | boyau | 3.11 | $69,047 | 12.1c | 202 | 44% | 73% |
-| B | oliman2 | 3.08 | $23,122 | 8.3c | 381 | 53% | 83% |
-| B | 0xdimasdep | 2.78 | $20,090 | 14.0c | 236 | 58% | 88% |
+| B | 0xdimasdep | 2.83 | $20,891 | 14.4c | 239 | 58% | 88% |
+| B | ismail40 | 2.82 | $30,195 | 5.5c | 522 | 46% | 60% |

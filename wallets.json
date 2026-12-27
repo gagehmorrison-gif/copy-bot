@@ -1,19 +1,45 @@
 {
-  "updated": "2026-12-26T14:28:51.619169+00:00",
+  "updated": "2026-12-27T15:13:21.550385+00:00",
   "version": 2,
-  "candidates": 4581,
+  "candidates": 4672,
   "wallets": [
     {
-      "profit": 12318,
-      "closed_bets": 693,
-      "win_rate": 0.225,
+      "profit": 20101,
+      "closed_bets": 937,
+      "win_rate": 0.427,
+      "good_months": 0.6,
+      "months": 10,
+      "roi": 0.319,
+      "skill": 91.96,
+      "wallet": "0x8b9ae3350d24ff84c9ce297cd8a7664f500f5f69",
+      "name": "HeHe2s",
+      "score": 91.96,
+      "tier": "A"
+    },
+    {
+      "profit": 6363,
+      "closed_bets": 713,
+      "win_rate": 0.703,
+      "good_months": 0.77,
+      "months": 13,
+      "roi": 0.052,
+      "skill": 47.24,
+      "wallet": "0xe92e50c2b459b38bd03438e19fe039f21bbe0a8d",
+      "name": "Raspampush",
+      "score": 47.24,
+      "tier": "A"
+    },
+    {
+      "profit": 12417,
+      "closed_bets": 697,
+      "win_rate": 0.224,
       "good_months": 0.83,
       "months": 6,
-      "roi": 0.8,
-      "skill": 35.85,
+      "roi": 0.812,
+      "skill": 35.87,
       "wallet": "0x2e5015b1fe25a7c6241293ccd8277d8122640ea8",
       "name": "sanls6",
-      "score": 35.85,
+      "score": 35.87,
       "tier": "A"
     },
     {
@@ -56,16 +82,16 @@
       "tier": "A"
     },
     {
-      "profit": 96451,
+      "profit": 96649,
       "closed_bets": 998,
-      "win_rate": 0.522,
+      "win_rate": 0.523,
       "good_months": 0.88,
       "months": 8,
-      "roi": 0.614,
-      "skill": 28.8,
+      "roi": 0.615,
+      "skill": 28.85,
       "wallet": "0x54a2c4cfc4332d831acc3f5a860d6540982c1d43",
       "name": "Oliveira39",
-      "score": 28.8,
+      "score": 28.85,
       "tier": "A"
     },
     {
@@ -95,16 +121,16 @@
       "tier": "A"
     },
     {
-      "profit": 29909,
+      "profit": 29866,
       "closed_bets": 841,
       "win_rate": 0.774,
       "good_months": 0.83,
       "months": 6,
       "roi": 0.141,
-      "skill": 23.14,
+      "skill": 23.13,
       "wallet": "0xe8ca3f758c93f44f3ec210542ab78afb7c0bcccb",
       "name": "Parkan312",
-      "score": 23.14,
+      "score": 23.13,
       "tier": "A"
     },
     {
@@ -173,19 +199,6 @@
       "tier": "A"
     },
     {
-      "profit": 42302,
-      "closed_bets": 987,
-      "win_rate": 0.488,
-      "good_months": 0.86,
-      "months": 7,
-      "roi": 0.058,
-      "skill": 8.9,
-      "wallet": "0x77fe6c84a1847f85f9e1577816eefa751408a351",
-      "name": "doksaodk",
-      "score": 8.9,
-      "tier": "A"
-    },
-    {
       "profit": 336175,
       "closed_bets": 348,
       "win_rate": 0.704,
@@ -199,7 +212,20 @@
       "tier": "A"
     },
     {
-      "profit": 45527,
+      "profit": 7836,
+      "closed_bets": 277,
+      "win_rate": 0.798,
+      "good_months": 0.7,
+      "months": 10,
+      "roi": 0.115,
+      "skill": 6.52,
+      "wallet": "0x3d8e1deadc0294f6aadf116ed067770bfc7b7fe3",
+      "name": "razdobudko95",
+      "score": 6.52,
+      "tier": "A"
+    },
+    {
+      "profit": 45439,
       "closed_bets": 985,
       "win_rate": 0.674,
       "good_months": 0.8,
@@ -248,7 +274,7 @@
       "wallet": "0x12f93b2a5cd5d370e2e2772246c3c7ceed7774ba",
       "name": "0x0x0x0x0x0x0x0x0x0x",
       "score": 5.49,
-      "tier": "A"
+      "tier": "B"
     },
     {
       "profit": 13190,
@@ -261,7 +287,7 @@
       "wallet": "0xe471565da86af7b6e99d9c955b0b35d1f0e0c87c",
       "name": "WhatTheHelly",
       "score": 4.46,
-      "tier": "A"
+      "tier": "B"
     },
     {
       "profit": 57258,
@@ -277,16 +303,16 @@
       "tier": "B"
     },
     {
-      "profit": 95263,
-      "closed_bets": 212,
-      "win_rate": 0.608,
+      "profit": 95297,
+      "closed_bets": 213,
+      "win_rate": 0.61,
       "good_months": 0.73,
       "months": 15,
       "roi": 0.071,
-      "skill": 4.19,
+      "skill": 4.26,
       "wallet": "0xff36c717909a7bad60e74eed3418009ff481e757",
       "name": "spx11",
-      "score": 4.19,
+      "score": 4.26,
       "tier": "B"
     },
     {
@@ -329,42 +355,29 @@
       "tier": "B"
     },
     {
-      "profit": 29643,
-      "closed_bets": 332,
-      "win_rate": 0.485,
-      "good_months": 0.68,
-      "months": 22,
-      "roi": 0.145,
-      "skill": 3.48,
-      "wallet": "0x670d76669e567a24a9876f92310436d029020825",
-      "name": "ebglyss",
-      "score": 3.48,
-      "tier": "B"
-    },
-    {
-      "profit": 23207,
-      "closed_bets": 389,
-      "win_rate": 0.535,
+      "profit": 23221,
+      "closed_bets": 390,
+      "win_rate": 0.536,
       "good_months": 1.0,
       "months": 6,
       "roi": 0.083,
-      "skill": 3.3,
+      "skill": 3.33,
       "wallet": "0xc684828f6b03487759ced2ebdd975f91f3532228",
       "name": "oliman2",
-      "score": 3.3,
+      "score": 3.33,
       "tier": "B"
     },
     {
-      "profit": 98465,
+      "profit": 97290,
       "closed_bets": 968,
-      "win_rate": 0.534,
+      "win_rate": 0.537,
       "good_months": 0.69,
       "months": 13,
-      "roi": 0.057,
-      "skill": 3.13,
+      "roi": 0.056,
+      "skill": 3.22,
       "wallet": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
       "name": "Wldntulike2know",
-      "score": 3.13,
+      "score": 3.22,
       "tier": "B"
     },
     {
@@ -381,29 +394,29 @@
       "tier": "B"
     },
     {
-      "profit": 20891,
-      "closed_bets": 239,
-      "win_rate": 0.582,
-      "good_months": 0.88,
-      "months": 8,
-      "roi": 0.144,
-      "skill": 2.83,
-      "wallet": "0x405876e6b5dea06e099a25ec0e9eeeef506349d2",
-      "name": "0xdimasdep",
-      "score": 2.83,
+      "profit": 7920,
+      "closed_bets": 753,
+      "win_rate": 0.726,
+      "good_months": 0.83,
+      "months": 6,
+      "roi": 0.064,
+      "skill": 3.11,
+      "wallet": "0x6a00928120d4e8ac077f7eef09b00e7c993c4684",
+      "name": "0x6A00928120D4E8AC077F7eEf09B00e7c993c4684-1783082116013",
+      "score": 3.11,
       "tier": "B"
     },
     {
-      "profit": 30195,
-      "closed_bets": 522,
-      "win_rate": 0.464,
-      "good_months": 0.6,
-      "months": 10,
-      "roi": 0.055,
-      "skill": 2.82,
-      "wallet": "0x4afbb6588c79f2c5e9019908fd7440224dd1ed2b",
-      "name": "ismail40",
-      "score": 2.82,
+      "profit": 21594,
+      "closed_bets": 241,
+      "win_rate": 0.585,
+      "good_months": 0.88,
+      "months": 8,
+      "roi": 0.148,
+      "skill": 2.96,
+      "wallet": "0x405876e6b5dea06e099a25ec0e9eeeef506349d2",
+      "name": "0xdimasdep",
+      "score": 2.96,
       "tier": "B"
     }
   ]

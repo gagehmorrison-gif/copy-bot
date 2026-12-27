@@ -1,5 +1,53 @@
 [
   {
+    "at": "2026-12-27 23:11",
+    "k": "skip",
+    "who": "Wldntulike2know",
+    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
+    "m": "Thunder \u2014 Spread: Rockets (-15.5)",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-27 23:11",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Thunder \u2014 Bucks vs. Thunder",
+    "n": "Market too small ($6,727 traded)"
+  },
+  {
+    "at": "2026-12-27 23:11",
+    "k": "sold",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Hawks \u2014 Hawks vs. Spurs",
+    "n": "They sold, so we sold at 0.36 (-1.30)"
+  },
+  {
+    "at": "2026-12-27 23:11",
+    "k": "sold",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Clippers \u2014 76ers vs. Clippers",
+    "n": "They sold, so we sold at 0.22 (-2.10)"
+  },
+  {
+    "at": "2026-12-27 23:11",
+    "k": "copy",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Clippers \u2014 76ers vs. Clippers",
+    "n": "They bet $6,269 at 0.25. We bet $48.26 at 0.23"
+  },
+  {
+    "at": "2026-12-27 23:11",
+    "k": "copy",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Hawks \u2014 Hawks vs. Spurs",
+    "n": "They bet $8,026 at 0.37. We bet $48.26 at 0.37"
+  },
+  {
     "at": "2026-12-27 19:30",
     "k": "skip",
     "who": "0xdimasdep",
@@ -1549,54 +1597,6 @@
     "who": "QuentinChen",
     "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
     "m": "Shandong Hi-Speed Kirin \u2014 Shenzhen Leopards vs. Shandong Hi-Speed Kirin",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 15:26",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Shandong Hi-Speed Kirin \u2014 Shenzhen Leopards vs. Shandong Hi-Speed Kirin",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 15:26",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Shandong Hi-Speed Kirin \u2014 Shenzhen Leopards vs. Shandong Hi-Speed Kirin",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 15:26",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Pelicans \u2014 Spread: Lakers (-7.5)",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 15:26",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Pelicans \u2014 Pelicans vs. Lakers",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 15:26",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Rockets \u2014 Spread: Rockets (-1.5)",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-16 15:26",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Warriors \u2014 Warriors vs. Grizzlies",
     "n": "Game had already started"
   }
 ]

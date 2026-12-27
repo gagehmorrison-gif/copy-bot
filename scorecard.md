@@ -1,12 +1,12 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-27 19:30 UTC — following 32 wallets_
+_Last updated 2026-12-27 23:11 UTC — following 32 wallets_
 
 ## The big picture
-- **Finished copies:** 13  |  **Still open:** 4
-- **Record:** 5 wins, 8 losses
-- **Paper bankroll:** $965.26 (started at $1,000)
-- **Paper profit:** $-34.74 on $477.43 bet (**-7.3%**)
-- **Average price jump before we got in:** -2.0¢
+- **Finished copies:** 15  |  **Still open:** 4
+- **Record:** 5 wins, 10 losses
+- **Paper bankroll:** $961.86 (started at $1,000)
+- **Paper profit:** $-38.14 on $573.95 bet (**-6.6%**)
+- **Average price jump before we got in:** -1.9¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
 
@@ -14,7 +14,7 @@ _Last updated 2026-12-27 19:30 UTC — following 32 wallets_
 | Wallet | Finished copies | Profit |
 |---|---|---|
 | AmphibiousCaldwellPope | 3 | $36.81 |
-| Moneyloverman | 5 | $9.19 |
+| Moneyloverman | 7 | $5.79 |
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | fortuneking | 1 | $-0.45 |
 | Wldntulike2know | 1 | $-23.58 |
@@ -24,6 +24,8 @@ _Last updated 2026-12-27 19:30 UTC — following 32 wallets_
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ❌ | Moneyloverman | Clippers — 76ers vs. Clippers | 0.23 | 0.22 | -2.1 |
+| ❌ | Moneyloverman | Hawks — Hawks vs. Spurs | 0.37 | 0.36 | -1.3 |
 | ✅ | Moneyloverman | Thunder — Thunder vs. Pelicans | 0.55 | 0.56 | 0.92 |
 | ❌ | AmphibiousCaldwellPope | Warriors — Warriors vs. Clippers | 0.58 | 0.0 | -47.32 |
 | ✅ | AmphibiousCaldwellPope | Mavericks — Mavericks vs. Warriors | 0.42 | 1.0 | 65.35 |

@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-29 01:35",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Thunder \u2014 Bucks vs. Thunder",
+    "n": "Price moved: they paid 0.77, now 0.82"
+  },
+  {
+    "at": "2026-12-29 01:35",
+    "k": "skip",
+    "who": "RocketScientist",
+    "w": "0x5fe0c26ab86beee51a32e726559b8fadace5d994",
+    "m": "Trail Blazers \u2014 Nets vs. Trail Blazers",
+    "n": "Market too small ($11,737 traded)"
+  },
+  {
     "at": "2026-12-28 22:53",
     "k": "skip",
     "who": "RocketScientist",
@@ -1582,21 +1598,5 @@
     "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
     "m": "Timberwolves \u2014 Lakers vs. Timberwolves",
     "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-17 02:48",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Bucks \u2014 Bucks vs. Rockets",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-17 02:48",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Cavaliers \u2014 Spread: Magic (-1.5)",
-    "n": "Market too small ($8,183 traded)"
   }
 ]

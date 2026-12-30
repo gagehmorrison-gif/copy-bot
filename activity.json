@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-30 15:06",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Thunder \u2014 Heat vs. Thunder",
+    "n": "Market too small ($18,093 traded)"
+  },
+  {
+    "at": "2026-12-30 15:06",
+    "k": "skip",
+    "who": "Absolyutno-pohuy",
+    "w": "0xe3e47233c71ccebab5885d1953d0beade45b8087",
+    "m": "Ivan Dorokhov \u2014 M15 Monastir: Ivan Dorokhov vs Kylian Collignon",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-30 11:15",
     "k": "skip",
     "who": "AmphibiousCaldwellPope",
@@ -1582,21 +1598,5 @@
     "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
     "m": "Yes \u2014 Will TSG 1899 Hoffenheim win on 2026-12-20?",
     "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-20 19:38",
-    "k": "copy",
-    "who": "Moneyloverman",
-    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
-    "m": "Bucks \u2014 Warriors vs. Bucks",
-    "n": "They bet $10,869 at 0.39. We bet $46.83 at 0.41"
-  },
-  {
-    "at": "2026-12-20 15:46",
-    "k": "skip",
-    "who": "0xspaghetti",
-    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
-    "m": "No \u2014 Torino FC vs. Cagliari Calcio: Both Teams to Score",
-    "n": "Market too small ($18,670 traded)"
   }
 ]

@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-30 11:15",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Thunder \u2014 Heat vs. Thunder",
+    "n": "Market too small ($13,060 traded)"
+  },
+  {
     "at": "2026-12-30 07:10",
     "k": "won",
     "who": "RocketScientist",
@@ -1590,13 +1598,5 @@
     "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
     "m": "No \u2014 Torino FC vs. Cagliari Calcio: Both Teams to Score",
     "n": "Market too small ($18,670 traded)"
-  },
-  {
-    "at": "2026-12-20 15:46",
-    "k": "skip",
-    "who": "0xspaghetti",
-    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
-    "m": "Under \u2014 ACF Fiorentina vs. Bologna FC 1909: O/U 3.5",
-    "n": "Game had already started"
   }
 ]

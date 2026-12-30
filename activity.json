@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-30 01:52",
+    "k": "copy",
+    "who": "RocketScientist",
+    "w": "0x5fe0c26ab86beee51a32e726559b8fadace5d994",
+    "m": "Lakers \u2014 Rockets vs. Lakers",
+    "n": "They bet $967 at 0.43. We bet $47.71 at 0.47"
+  },
+  {
     "at": "2026-12-30 01:12",
     "k": "sold",
     "who": "RocketScientist",
@@ -1589,14 +1597,6 @@
     "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
     "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
     "m": "Yes \u2014 Will FC Basel 1893 vs. FC Zurich end in a draw?",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-19 20:33",
-    "k": "skip",
-    "who": "0xspaghetti",
-    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
-    "m": "Yes \u2014 Will Juventus FC win on 2026-12-19?",
     "n": "Game had already started"
   }
 ]

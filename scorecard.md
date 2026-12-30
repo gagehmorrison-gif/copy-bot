@@ -1,12 +1,12 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-30 01:42 UTC — following 33 wallets_
+_Last updated 2026-12-30 01:52 UTC — following 33 wallets_
 
 ## The big picture
-- **Finished copies:** 20  |  **Still open:** 6
+- **Finished copies:** 20  |  **Still open:** 7
 - **Record:** 5 wins, 15 losses
 - **Paper bankroll:** $954.14 (started at $1,000)
 - **Paper profit:** $-45.86 on $813.82 bet (**-5.6%**)
-- **Average price jump before we got in:** -1.0¢
+- **Average price jump before we got in:** -0.8¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
 
@@ -55,6 +55,7 @@ _Last updated 2026-12-30 01:42 UTC — following 33 wallets_
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
 | Moneyloverman | Lakers — Rockets vs. Lakers | 0.44 | 0.48 |
 | Moneyloverman | Spurs — Spurs vs. Grizzlies | 0.644 | 0.68 |
+| RocketScientist | Lakers — Rockets vs. Lakers | 0.43 | 0.47 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

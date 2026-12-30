@@ -1,12 +1,12 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-30 02:22 UTC — following 33 wallets_
+_Last updated 2026-12-30 02:32 UTC — following 33 wallets_
 
 ## The big picture
-- **Finished copies:** 20  |  **Still open:** 7
+- **Finished copies:** 20  |  **Still open:** 8
 - **Record:** 5 wins, 15 losses
 - **Paper bankroll:** $954.14 (started at $1,000)
 - **Paper profit:** $-45.86 on $813.82 bet (**-5.6%**)
-- **Average price jump before we got in:** -0.8¢
+- **Average price jump before we got in:** -0.7¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
 
@@ -56,6 +56,7 @@ _Last updated 2026-12-30 02:22 UTC — following 33 wallets_
 | Moneyloverman | Lakers — Rockets vs. Lakers | 0.44 | 0.48 |
 | Moneyloverman | Spurs — Spurs vs. Grizzlies | 0.644 | 0.68 |
 | RocketScientist | Lakers — Rockets vs. Lakers | 0.43 | 0.47 |
+| RocketScientist | 76ers — 76ers vs. Kings | 0.81 | 0.82 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

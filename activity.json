@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-30 03:02",
+    "k": "skip",
+    "who": "AmphibiousCaldwellPope",
+    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
+    "m": "Suns \u2014 76ers vs. Suns",
+    "n": "Market too small ($12,872 traded)"
+  },
+  {
     "at": "2026-12-30 02:42",
     "k": "skip",
     "who": "ismail40",
@@ -1581,14 +1589,6 @@
     "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
     "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
     "m": "No \u2014 Will FC Basel 1893 win on 2026-12-19?",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-19 21:42",
-    "k": "skip",
-    "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
-    "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
-    "m": "Yes \u2014 Will FC Basel 1893 vs. FC Zurich end in a draw?",
     "n": "Game had already started"
   },
   {

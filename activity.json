@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-30 00:02",
+    "k": "copy",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Spurs \u2014 Spurs vs. Grizzlies",
+    "n": "They bet $26,242 at 0.64. We bet $47.87 at 0.68"
+  },
+  {
+    "at": "2026-12-30 00:02",
+    "k": "copy",
+    "who": "RocketScientist",
+    "w": "0x5fe0c26ab86beee51a32e726559b8fadace5d994",
+    "m": "Spurs \u2014 Spurs vs. Grizzlies",
+    "n": "They bet $2,112 at 0.65. We bet $47.87 at 0.68"
+  },
+  {
     "at": "2026-12-29 23:29",
     "k": "skip",
     "who": "RocketScientist",
@@ -1582,21 +1598,5 @@
     "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
     "m": "Yes \u2014 Will RB Leipzig win on 2026-12-19?",
     "n": "Game over: +18.78"
-  },
-  {
-    "at": "2026-12-19 17:23",
-    "k": "skip",
-    "who": "0xspaghetti",
-    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
-    "m": "No \u2014 AC Milan vs. Como 1907: Both Teams to Score",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-19 17:23",
-    "k": "skip",
-    "who": "Do-Not-Redeem",
-    "w": "0xad89f899f1524533adfd1e6a07da692fcd92f6e1",
-    "m": "Over \u2014 Leeds United FC vs. Fulham FC: O/U 0.5",
-    "n": "Game had already started"
   }
 ]

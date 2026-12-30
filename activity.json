@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-30 02:42",
+    "k": "skip",
+    "who": "ismail40",
+    "w": "0x4afbb6588c79f2c5e9019908fd7440224dd1ed2b",
+    "m": "Pacers \u2014 Clippers vs. Pacers",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-30 02:42",
+    "k": "copy",
+    "who": "RocketScientist",
+    "w": "0x5fe0c26ab86beee51a32e726559b8fadace5d994",
+    "m": "Trail Blazers \u2014 Nets vs. Trail Blazers",
+    "n": "They bet $578 at 0.77. We bet $47.71 at 0.77"
+  },
+  {
     "at": "2026-12-30 02:32",
     "k": "copy",
     "who": "RocketScientist",
@@ -1565,22 +1581,6 @@
     "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
     "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
     "m": "No \u2014 Will FC Basel 1893 win on 2026-12-19?",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-19 21:42",
-    "k": "skip",
-    "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
-    "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
-    "m": "Yes \u2014 Will FC Basel 1893 vs. FC Zurich end in a draw?",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-19 21:42",
-    "k": "skip",
-    "who": "0xd37d84a14d70ac7300defe9997074b3b3fd7c70",
-    "w": "0xd37d84a14d70ac7300defe9997074b3b3fd7c735",
-    "m": "Yes \u2014 Will FC Basel 1893 vs. FC Zurich end in a draw?",
     "n": "Game had already started"
   },
   {

@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-30 01:12",
+    "k": "sold",
+    "who": "RocketScientist",
+    "w": "0x5fe0c26ab86beee51a32e726559b8fadace5d994",
+    "m": "Spurs \u2014 Spurs vs. Grizzlies",
+    "n": "They sold, so we sold at 0.66 (-1.41)"
+  },
+  {
     "at": "2026-12-30 01:02",
     "k": "skip",
     "who": "unknowngambler",
@@ -1590,13 +1598,5 @@
     "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
     "m": "Yes \u2014 Will Juventus FC win on 2026-12-19?",
     "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-19 20:33",
-    "k": "skip",
-    "who": "RocketScientist",
-    "w": "0x5fe0c26ab86beee51a32e726559b8fadace5d994",
-    "m": "Clippers \u2014 Pacers vs. Clippers",
-    "n": "Market too small ($8,321 traded)"
   }
 ]

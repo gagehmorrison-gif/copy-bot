@@ -1,11 +1,11 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-30 01:02 UTC — following 33 wallets_
+_Last updated 2026-12-30 01:12 UTC — following 33 wallets_
 
 ## The big picture
-- **Finished copies:** 19  |  **Still open:** 7
-- **Record:** 5 wins, 14 losses
-- **Paper bankroll:** $955.55 (started at $1,000)
-- **Paper profit:** $-44.45 on $765.95 bet (**-5.8%**)
+- **Finished copies:** 20  |  **Still open:** 6
+- **Record:** 5 wins, 15 losses
+- **Paper bankroll:** $954.14 (started at $1,000)
+- **Paper profit:** $-45.86 on $813.82 bet (**-5.6%**)
 - **Average price jump before we got in:** -1.0¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
@@ -17,7 +17,7 @@ _Last updated 2026-12-30 01:02 UTC — following 33 wallets_
 | Moneyloverman | 7 | $5.79 |
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | fortuneking | 1 | $-0.45 |
-| RocketScientist | 4 | $-6.31 |
+| RocketScientist | 5 | $-7.72 |
 | Wldntulike2know | 1 | $-23.58 |
 | silentvector10 | 1 | $-25.00 |
 | Parkan312 | 1 | $-34.82 |
@@ -25,6 +25,7 @@ _Last updated 2026-12-30 01:02 UTC — following 33 wallets_
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ❌ | RocketScientist | Spurs — Spurs vs. Grizzlies | 0.68 | 0.66 | -1.41 |
 | ❌ | RocketScientist | Pacers — Clippers vs. Pacers | 0.76 | 0.73 | -1.89 |
 | ❌ | RocketScientist | Grizzlies — Spurs vs. Grizzlies | 0.38 | 0.37 | -1.26 |
 | ❌ | RocketScientist | Wizards — Wizards vs. Raptors | 0.29 | 0.28 | -1.66 |
@@ -53,7 +54,6 @@ _Last updated 2026-12-30 01:02 UTC — following 33 wallets_
 | 0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973 | Partizan — Partizan vs. Spartak Subotica | 0.69 | 0.52 |
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
 | Moneyloverman | Lakers — Rockets vs. Lakers | 0.44 | 0.48 |
-| RocketScientist | Spurs — Spurs vs. Grizzlies | 0.65 | 0.68 |
 | Moneyloverman | Spurs — Spurs vs. Grizzlies | 0.644 | 0.68 |
 
 ## Wallets being followed

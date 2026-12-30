@@ -1,11 +1,11 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-30 03:02 UTC — following 33 wallets_
+_Last updated 2026-12-30 07:10 UTC — following 33 wallets_
 
 ## The big picture
-- **Finished copies:** 20  |  **Still open:** 9
-- **Record:** 5 wins, 15 losses
-- **Paper bankroll:** $954.14 (started at $1,000)
-- **Paper profit:** $-45.86 on $813.82 bet (**-5.6%**)
+- **Finished copies:** 25  |  **Still open:** 4
+- **Record:** 10 wins, 15 losses
+- **Paper bankroll:** $1,107.21 (started at $1,000)
+- **Paper profit:** $107.21 on $1,052.84 bet (**+10.2%**)
 - **Average price jump before we got in:** -0.7¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
@@ -13,11 +13,11 @@ _Last updated 2026-12-30 03:02 UTC — following 33 wallets_
 ## How each wallet is doing for you
 | Wallet | Finished copies | Profit |
 |---|---|---|
+| Moneyloverman | 9 | $80.34 |
+| RocketScientist | 8 | $70.80 |
 | AmphibiousCaldwellPope | 3 | $36.81 |
-| Moneyloverman | 7 | $5.79 |
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | fortuneking | 1 | $-0.45 |
-| RocketScientist | 5 | $-7.72 |
 | Wldntulike2know | 1 | $-23.58 |
 | silentvector10 | 1 | $-25.00 |
 | Parkan312 | 1 | $-34.82 |
@@ -25,10 +25,15 @@ _Last updated 2026-12-30 03:02 UTC — following 33 wallets_
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ✅ | RocketScientist | Trail Blazers — Nets vs. Trail Blazers | 0.77 | 1.0 | 14.25 |
+| ✅ | RocketScientist | 76ers — 76ers vs. Kings | 0.82 | 1.0 | 10.47 |
+| ✅ | RocketScientist | Lakers — Rockets vs. Lakers | 0.47 | 1.0 | 53.8 |
+| ✅ | Moneyloverman | Spurs — Spurs vs. Grizzlies | 0.68 | 1.0 | 22.53 |
 | ❌ | RocketScientist | Spurs — Spurs vs. Grizzlies | 0.68 | 0.66 | -1.41 |
 | ❌ | RocketScientist | Pacers — Clippers vs. Pacers | 0.76 | 0.73 | -1.89 |
 | ❌ | RocketScientist | Grizzlies — Spurs vs. Grizzlies | 0.38 | 0.37 | -1.26 |
 | ❌ | RocketScientist | Wizards — Wizards vs. Raptors | 0.29 | 0.28 | -1.66 |
+| ✅ | Moneyloverman | Lakers — Rockets vs. Lakers | 0.48 | 1.0 | 52.02 |
 | ❌ | RocketScientist | Spurs — Spurs vs. Grizzlies | 0.64 | 0.62 | -1.5 |
 | ❌ | Moneyloverman | Clippers — 76ers vs. Clippers | 0.23 | 0.22 | -2.1 |
 | ❌ | Moneyloverman | Hawks — Hawks vs. Spurs | 0.37 | 0.36 | -1.3 |
@@ -40,11 +45,6 @@ _Last updated 2026-12-30 03:02 UTC — following 33 wallets_
 | ✅ | AmphibiousCaldwellPope | Yes — Will RB Leipzig win on 2026-12-19? | 0.55 | 1.0 | 18.78 |
 | ❌ | Moneyloverman | Knicks — Knicks vs. Rockets | 0.43 | 0.42 | -0.53 |
 | ❌ | Moneyloverman | Wizards — Wizards vs. Celtics | 0.28 | 0.27 | -0.82 |
-| ❌ | fortuneking | KK Crvena Zvezda — KK Crvena Zvezda vs. Borac | 0.52 | 0.51 | -0.45 |
-| ❌ | Wldntulike2know | Spurs — Spurs vs. Celtics | 0.54 | 0.0 | -23.58 |
-| ❌ | Parkan312 | Under 2.5 — Martin Landaluce vs. Joel Schwaerzler: Total Sets O/U 2.5 | 0.14 | 0.04 | -34.82 |
-| ✅ | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | Yes — Exact Score: ADO Den Haag 0 - 0 SBV Excelsior? | 0.94 | 1.0 | 3.11 |
-| ❌ | silentvector10 | Yes — Will Manchester City FC win on 2026-12-05? | 0.48 | 0.0 | -25.0 |
 
 ## Open copies
 | Wallet | Bet | They paid | We paid |
@@ -53,11 +53,6 @@ _Last updated 2026-12-30 03:02 UTC — following 33 wallets_
 | piratesfan1313 | Yes — Will Manchester City win the 2026-27 UEFA Champions League Championship? | 0.052 | 0.063 |
 | 0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973 | Partizan — Partizan vs. Spartak Subotica | 0.69 | 0.52 |
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
-| Moneyloverman | Lakers — Rockets vs. Lakers | 0.44 | 0.48 |
-| Moneyloverman | Spurs — Spurs vs. Grizzlies | 0.644 | 0.68 |
-| RocketScientist | Lakers — Rockets vs. Lakers | 0.43 | 0.47 |
-| RocketScientist | 76ers — 76ers vs. Kings | 0.81 | 0.82 |
-| RocketScientist | Trail Blazers — Nets vs. Trail Blazers | 0.77 | 0.77 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

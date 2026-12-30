@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-30 00:13",
+    "k": "skip",
+    "who": "unknowngambler",
+    "w": "0x483f1846ad5bc571db9b7de1c3850ce439a6bfa8",
+    "m": "Clemson \u2014 Oklahoma State vs. Clemson",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-30 00:13",
+    "k": "sold",
+    "who": "RocketScientist",
+    "w": "0x5fe0c26ab86beee51a32e726559b8fadace5d994",
+    "m": "Pacers \u2014 Clippers vs. Pacers",
+    "n": "They sold, so we sold at 0.73 (-1.89)"
+  },
+  {
     "at": "2026-12-30 00:02",
     "k": "copy",
     "who": "Moneyloverman",
@@ -1582,21 +1598,5 @@
     "w": "0x5fe0c26ab86beee51a32e726559b8fadace5d994",
     "m": "Cavaliers \u2014 Cavaliers vs. Pistons",
     "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-19 20:33",
-    "k": "skip",
-    "who": "RocketScientist",
-    "w": "0x5fe0c26ab86beee51a32e726559b8fadace5d994",
-    "m": "Warriors \u2014 Warriors vs. Raptors",
-    "n": "Game had already started"
-  },
-  {
-    "at": "2026-12-19 19:52",
-    "k": "won",
-    "who": "AmphibiousCaldwellPope",
-    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
-    "m": "Yes \u2014 Will RB Leipzig win on 2026-12-19?",
-    "n": "Game over: +18.78"
   }
 ]

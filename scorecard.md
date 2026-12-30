@@ -1,5 +1,5 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-30 01:22 UTC — following 33 wallets_
+_Last updated 2026-12-30 01:32 UTC — following 33 wallets_
 
 ## The big picture
 - **Finished copies:** 20  |  **Still open:** 6

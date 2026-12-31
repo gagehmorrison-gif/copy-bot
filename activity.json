@@ -1,5 +1,37 @@
 [
   {
+    "at": "2026-12-31 02:00",
+    "k": "copy",
+    "who": "Wldntulike2know",
+    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
+    "m": "Rockets \u2014 Rockets vs. Warriors",
+    "n": "They bet $705 at 0.62. We bet $27.68 at 0.64"
+  },
+  {
+    "at": "2026-12-31 02:00",
+    "k": "skip",
+    "who": "unknowngambler",
+    "w": "0x483f1846ad5bc571db9b7de1c3850ce439a6bfa8",
+    "m": "Green Bay Phoenix \u2014 Green Bay Phoenix vs. Oakland Golden Grizzlies",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-31 02:00",
+    "k": "skip",
+    "who": "unknowngambler",
+    "w": "0x483f1846ad5bc571db9b7de1c3850ce439a6bfa8",
+    "m": "Kentucky \u2014 Penn State vs. Kentucky",
+    "n": "Game had already started"
+  },
+  {
+    "at": "2026-12-31 02:00",
+    "k": "skip",
+    "who": "dsafafddfsdfssssssssssssssssssssss",
+    "w": "0x819129ecbbebd2bfb718340364c700b2b7978a35",
+    "m": "Alan Soutar \u2014 PDC World Championship: Alan Soutar vs Cameron Crabtree",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-30 21:17",
     "k": "skip",
     "who": "0xspaghetti",
@@ -1566,37 +1598,5 @@
     "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
     "m": "Grizzlies \u2014 Raptors vs. Grizzlies",
     "n": "Market too small ($1,406 traded)"
-  },
-  {
-    "at": "2026-12-21 11:15",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Zhejiang Golden Bulls \u2014 Zhejiang Golden Bulls vs. Shanxi Loongs",
-    "n": "Market too small ($21,703 traded)"
-  },
-  {
-    "at": "2026-12-21 11:15",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Zhejiang Golden Bulls \u2014 Zhejiang Golden Bulls vs. Shanxi Loongs",
-    "n": "Market too small ($21,703 traded)"
-  },
-  {
-    "at": "2026-12-21 07:24",
-    "k": "skip",
-    "who": "QuentinChen",
-    "w": "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7",
-    "m": "Zhejiang Golden Bulls \u2014 Zhejiang Golden Bulls vs. Shanxi Loongs",
-    "n": "Market too small ($3,003 traded)"
-  },
-  {
-    "at": "2026-12-21 04:03",
-    "k": "won",
-    "who": "Moneyloverman",
-    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
-    "m": "Warriors \u2014 Warriors vs. Bucks",
-    "n": "Game over: +21.04"
   }
 ]

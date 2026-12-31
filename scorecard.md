@@ -1,12 +1,12 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-30 21:17 UTC — following 33 wallets_
+_Last updated 2026-12-31 02:00 UTC — following 34 wallets_
 
 ## The big picture
-- **Finished copies:** 25  |  **Still open:** 5
+- **Finished copies:** 25  |  **Still open:** 6
 - **Record:** 10 wins, 15 losses
 - **Paper bankroll:** $1,107.21 (started at $1,000)
 - **Paper profit:** $107.21 on $1,052.84 bet (**+10.2%**)
-- **Average price jump before we got in:** -0.7¢
+- **Average price jump before we got in:** -0.6¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
 
@@ -54,40 +54,42 @@ _Last updated 2026-12-30 21:17 UTC — following 33 wallets_
 | 0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973 | Partizan — Partizan vs. Spartak Subotica | 0.69 | 0.52 |
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
 | Moneyloverman | Suns — 76ers vs. Suns | 0.604 | 0.61 |
+| Wldntulike2know | Rockets — Rockets vs. Warriors | 0.62 | 0.64 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |
 |---|---|---|---|---|---|---|---|
+| A | HeHe2s | 40.97 | $16,107 | 22.5c | 557 | 64% | 79% |
 | A | Stavenson | 31.62 | $268,128 | 10.7c | 978 | 91% | 100% |
-| A | zhiber | 30.05 | $75,875 | 49.0c | 999 | 51% | 89% |
+| A | zhiber | 30.11 | $75,894 | 49.0c | 999 | 51% | 89% |
 | A | Gucky-45 | 29.34 | $91,552 | 12.4c | 375 | 32% | 67% |
 | A | Oliveira39 | 28.76 | $92,303 | 58.7c | 998 | 52% | 75% |
 | A | 0xd485Cb3aFE838F3DdfdAC69fc14d3b7109E6E57 | 27.9 | $152,400 | 9.8c | 904 | 96% | 100% |
+| A | LiquidatedDegen | 27.63 | $207,219 | 111.2c | 697 | 86% | 100% |
 | A | roberto73 | 25.46 | $125,783 | 31.8c | 998 | 67% | 100% |
-| A | Absolyutno-pohuy | 24.07 | $33,629 | 6.6c | 680 | 89% | 90% |
-| A | Parkan312 | 23.23 | $29,848 | 14.1c | 841 | 78% | 83% |
+| A | Absolyutno-pohuy | 24.0 | $33,723 | 6.5c | 680 | 89% | 90% |
+| A | Parkan312 | 23.08 | $29,734 | 14.0c | 841 | 77% | 83% |
 | A | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 17.81 | $78,151 | 24.1c | 294 | 84% | 100% |
-| A | 0055501 | 16.12 | $173,169 | 24.7c | 879 | 86% | 100% |
+| A | 0055501 | 16.28 | $173,409 | 24.7c | 879 | 86% | 100% |
 | A | Do-Not-Redeem | 10.49 | $148,513 | 7.9c | 486 | 74% | 82% |
-| A | RocketScientist | 9.84 | $49,219 | 3.0c | 599 | 69% | 75% |
 | A | milkthedip | 9.73 | $11,503 | 4.0c | 203 | 39% | 60% |
-| A | Moneyloverman | 7.44 | $333,722 | 3.5c | 351 | 70% | 89% |
+| A | dsafafddfsdfssssssssssssssssssssss | 9.15 | $36,820 | 7.2c | 848 | 66% | 89% |
+| A | doksaodk | 8.94 | $42,317 | 5.8c | 987 | 49% | 86% |
+| A | Moneyloverman | 7.38 | $335,985 | 3.5c | 353 | 70% | 89% |
+| A | razdobudko95 | 6.57 | $8,239 | 11.8c | 291 | 79% | 80% |
 | A | arman1969 | 6.38 | $153,760 | 22.4c | 642 | 56% | 90% |
-| A | AmphibiousCaldwellPope | 6.3 | $46,202 | 5.8c | 985 | 67% | 80% |
-| A | piratesfan1313 | 5.88 | $316,570 | 17.0c | 528 | 48% | 76% |
-| A | OhneScharf | 5.51 | $41,437 | 26.4c | 587 | 68% | 79% |
-| A | 0x0x0x0x0x0x0x0x0x0x | 5.49 | $15,682 | 4.1c | 1000 | 75% | 83% |
-| A | Erick2307 | 4.44 | $57,258 | 4.4c | 730 | 52% | 100% |
-| B | WhatTheHelly | 4.4 | $12,954 | 10.0c | 793 | 22% | 69% |
+| A | AmphibiousCaldwellPope | 6.14 | $47,042 | 5.7c | 985 | 67% | 70% |
+| B | piratesfan1313 | 5.88 | $316,570 | 17.0c | 528 | 48% | 76% |
+| B | 0x0x0x0x0x0x0x0x0x0x | 5.49 | $15,682 | 4.1c | 1000 | 75% | 83% |
+| B | mommydualipa | 4.64 | $14,601 | 10.2c | 641 | 37% | 71% |
+| B | Erick2307 | 4.44 | $57,258 | 4.4c | 730 | 52% | 100% |
 | B | spx11 | 4.26 | $95,297 | 7.1c | 213 | 61% | 73% |
 | B | Nomadxl | 3.96 | $54,941 | 11.8c | 726 | 52% | 100% |
-| B | 0x332a020cfAB56b019B470cA47B63fDA745D6c9a2-1724751213873 | 3.94 | $125,259 | 22.9c | 562 | 38% | 64% |
-| B | fortuneking | 3.62 | $62,543 | 7.6c | 865 | 64% | 67% |
+| B | 0x332a020cfAB56b019B470cA47B63fDA745D6c9a2-1724751213873 | 3.86 | $125,246 | 22.9c | 563 | 38% | 64% |
+| B | fortuneking | 3.55 | $62,050 | 7.6c | 865 | 64% | 67% |
 | B | oliman2 | 3.33 | $23,221 | 8.3c | 390 | 54% | 100% |
 | B | boyau | 3.11 | $69,047 | 12.1c | 202 | 44% | 73% |
 | B | 0xdimasdep | 3.02 | $22,054 | 15.0c | 242 | 59% | 88% |
-| B | unknowngambler | 3.01 | $178,000 | 9.8c | 993 | 59% | 78% |
-| B | Wldntulike2know | 2.92 | $84,726 | 4.8c | 969 | 54% | 75% |
-| B | ismail40 | 2.62 | $29,571 | 5.2c | 541 | 46% | 60% |
-| B | Lidongo | 2.57 | $22,723 | 17.1c | 217 | 69% | 73% |
-| B | 0xspaghetti | 2.52 | $46,292 | 9.5c | 236 | 50% | 73% |
+| B | unknowngambler | 2.92 | $182,115 | 10.0c | 993 | 59% | 78% |
+| B | tizzles | 2.87 | $19,397 | 21.4c | 207 | 60% | 62% |
+| B | Wldntulike2know | 2.68 | $89,018 | 5.0c | 969 | 53% | 75% |

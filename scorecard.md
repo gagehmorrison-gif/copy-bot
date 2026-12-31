@@ -1,11 +1,11 @@
 # Copy-Trade Bot Scorecard
-_Last updated 2026-12-31 02:00 UTC — following 34 wallets_
+_Last updated 2026-12-31 08:39 UTC — following 34 wallets_
 
 ## The big picture
-- **Finished copies:** 25  |  **Still open:** 6
-- **Record:** 10 wins, 15 losses
-- **Paper bankroll:** $1,107.21 (started at $1,000)
-- **Paper profit:** $107.21 on $1,052.84 bet (**+10.2%**)
+- **Finished copies:** 27  |  **Still open:** 4
+- **Record:** 11 wins, 16 losses
+- **Paper bankroll:** $1,114.92 (started at $1,000)
+- **Paper profit:** $114.92 on $1,135.88 bet (**+10.1%**)
 - **Average price jump before we got in:** -0.6¢
 
 **How to read this:** green % after 50+ finished copies = copying works. Check the wallet table too — drop wallets that lose you money.
@@ -13,18 +13,20 @@ _Last updated 2026-12-31 02:00 UTC — following 34 wallets_
 ## How each wallet is doing for you
 | Wallet | Finished copies | Profit |
 |---|---|---|
-| Moneyloverman | 9 | $80.34 |
+| Moneyloverman | 10 | $115.73 |
 | RocketScientist | 8 | $70.80 |
 | AmphibiousCaldwellPope | 3 | $36.81 |
 | 0xd37d84a14d70ac7300defe9997074b3b3fd7c70 | 1 | $3.11 |
 | fortuneking | 1 | $-0.45 |
-| Wldntulike2know | 1 | $-23.58 |
 | silentvector10 | 1 | $-25.00 |
 | Parkan312 | 1 | $-34.82 |
+| Wldntulike2know | 2 | $-51.26 |
 
 ## Last 20 finished
 | Result | Wallet | Bet | Paid | Exit | Profit |
 |---|---|---|---|---|---|
+| ❌ | Wldntulike2know | Rockets — Rockets vs. Warriors | 0.64 | 0.0 | -27.68 |
+| ✅ | Moneyloverman | Suns — 76ers vs. Suns | 0.61 | 1.0 | 35.39 |
 | ✅ | RocketScientist | Trail Blazers — Nets vs. Trail Blazers | 0.77 | 1.0 | 14.25 |
 | ✅ | RocketScientist | 76ers — 76ers vs. Kings | 0.82 | 1.0 | 10.47 |
 | ✅ | RocketScientist | Lakers — Rockets vs. Lakers | 0.47 | 1.0 | 53.8 |
@@ -43,8 +45,6 @@ _Last updated 2026-12-31 02:00 UTC — following 34 wallets_
 | ✅ | Moneyloverman | Warriors — Warriors vs. Bucks | 0.69 | 1.0 | 21.04 |
 | ❌ | Moneyloverman | Bucks — Warriors vs. Bucks | 0.41 | 0.31 | -11.42 |
 | ✅ | AmphibiousCaldwellPope | Yes — Will RB Leipzig win on 2026-12-19? | 0.55 | 1.0 | 18.78 |
-| ❌ | Moneyloverman | Knicks — Knicks vs. Rockets | 0.43 | 0.42 | -0.53 |
-| ❌ | Moneyloverman | Wizards — Wizards vs. Celtics | 0.28 | 0.27 | -0.82 |
 
 ## Open copies
 | Wallet | Bet | They paid | We paid |
@@ -53,8 +53,6 @@ _Last updated 2026-12-31 02:00 UTC — following 34 wallets_
 | piratesfan1313 | Yes — Will Manchester City win the 2026-27 UEFA Champions League Championship? | 0.052 | 0.063 |
 | 0x465aCE6EF4D7E4c09bdb0fAd52ef7016286Ec619-1773052140973 | Partizan — Partizan vs. Spartak Subotica | 0.69 | 0.52 |
 | AmphibiousCaldwellPope | Yes — Will the Detroit Pistons be the 2027 NBA Eastern Conference Champion? | 0.11 | 0.12 |
-| Moneyloverman | Suns — 76ers vs. Suns | 0.604 | 0.61 |
-| Wldntulike2know | Rockets — Rockets vs. Warriors | 0.62 | 0.64 |
 
 ## Wallets being followed
 | Tier | Name | Skill score | Profit | Cents per $ | Finished bets | Win rate | Good months |

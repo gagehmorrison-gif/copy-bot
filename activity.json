@@ -1,5 +1,29 @@
 [
   {
+    "at": "2026-12-31 08:39",
+    "k": "lost",
+    "who": "Wldntulike2know",
+    "w": "0x81804300d6b3f3a59424ca86b3d461b9a1b7f4da",
+    "m": "Rockets \u2014 Rockets vs. Warriors",
+    "n": "Game over: -27.68"
+  },
+  {
+    "at": "2026-12-31 08:39",
+    "k": "won",
+    "who": "Moneyloverman",
+    "w": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+    "m": "Suns \u2014 76ers vs. Suns",
+    "n": "Game over: +35.39"
+  },
+  {
+    "at": "2026-12-31 08:39",
+    "k": "skip",
+    "who": "LiquidatedDegen",
+    "w": "0xd48d4e91323a003f34faa364cba2120429bd1dd3",
+    "m": "Miami (FL) \u2014 Miami (FL) vs. Utah",
+    "n": "Game had already started"
+  },
+  {
     "at": "2026-12-31 02:00",
     "k": "copy",
     "who": "Wldntulike2know",
@@ -1574,29 +1598,5 @@
     "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
     "m": "Yes \u2014 Chelsea FC vs. Aston Villa FC: Both Teams to Score",
     "n": "Market too small ($20,563 traded)"
-  },
-  {
-    "at": "2026-12-21 17:24",
-    "k": "skip",
-    "who": "0xspaghetti",
-    "w": "0xd8fe4034a192baa7fc53992180db5621bdb68591",
-    "m": "Yes \u2014 Chelsea FC vs. Aston Villa FC: Both Teams to Score",
-    "n": "Market too small ($20,563 traded)"
-  },
-  {
-    "at": "2026-12-21 17:24",
-    "k": "skip",
-    "who": "fortuneking",
-    "w": "0x86c878cde72660ec52f5e6f0f0438b76de8fc867",
-    "m": "Sean Hodkin \u2014 UTR: Sean Hodkin vs. Dylan Davies",
-    "n": "Market too small ($3,407 traded)"
-  },
-  {
-    "at": "2026-12-21 17:24",
-    "k": "skip",
-    "who": "AmphibiousCaldwellPope",
-    "w": "0xd529dd5115ea1d2835f1af6ac80f10117e59f0d4",
-    "m": "Grizzlies \u2014 Raptors vs. Grizzlies",
-    "n": "Market too small ($1,406 traded)"
   }
 ]
